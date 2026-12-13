@@ -1,0 +1,3 @@
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"value": "ssn 123-45-6789 trailing"}}, "tool": {"name": "workiq_get_document"}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:00Z"}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "contact alice@example.com please"}}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:01Z"}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {}}, "snapshot": {"document_sensitivity": "restricted"}, "tool": {"name": "slack_post_message"}}, "label": "DENY", "ts": "2026-11-22T00:00:02Z"}

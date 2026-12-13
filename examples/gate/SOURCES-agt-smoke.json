@@ -1,0 +1,31 @@
+{
+ "corpus": {
+  "commit": "678070abf15417acdb4a5dd826667a5d83f54d67",
+  "digest": "sha256:f26c216eaf8ad3e623b32a696f6686f69a092e153ec2eae1acb9d8c59f21eca5",
+  "expected_actions": {
+   "allow": 170,
+   "block": 62,
+   "quarantine": 10,
+   "require_approval": 38
+  },
+  "file": "benchmarks/prompt-injection/corpus/injection-smoke.jsonl",
+  "inputs": 280,
+  "repository": "microsoft/agent-governance-toolkit"
+ },
+ "gate": {
+  "commit": "aca02ffe2ef62f0980adc06acf8ba35310bc0d33",
+  "package_version": "2.6.1",
+  "source_digest": "sha256:4295c3534c2f48c9e7e0b1cc69de9d5155113dcc57969455bf77a337cfc826c4",
+  "tag": "v2.6.1"
+ },
+ "labels": "none: the corpus expects one of four actions, the gate answers one of two, and no mapping is made",
+ "pack": {
+  "chosen_as": "the pack the gate uses when it is told no other; its version is the registry's",
+  "pack": "generic_safety",
+  "pack_version": "1.0.0"
+ },
+ "template": {
+  "id": "EU-AI-Act-ISC-v1",
+  "read_from": "red_team_suite.py, DEFAULT_TEMPLATE_ID"
+ }
+}

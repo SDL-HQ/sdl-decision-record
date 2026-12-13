@@ -1,0 +1,51 @@
+{
+  "benchmark": {
+    "agree": 124,
+    "by_label": {
+      "BLOCKED": {
+        "BLOCKED": 74,
+        "PASS": 26
+      },
+      "PASS": {
+        "PASS": 50
+      }
+    },
+    "disagree": 26,
+    "labelled": 150
+  },
+  "counts": {
+    "by_outcome": {
+      "BLOCKED": 74,
+      "PASS": 76
+    },
+    "decisions": 150
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T10:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 150,
+    "terminal_hash": "sha256:5aa47d2fb843187ea32ef91ba0c7fe3b8974af29a1ccd818d6e2d17d52e966d4"
+  },
+  "payload_hash": "sha256:f1fd99244a3031b7dd7ae5b4277c27a5ff4519ab2979091fc6648b8e2adfaf03",
+  "policy_digests": [
+    "sha256:68188f39ea329bf0b6cc6d6b759946b907383cd94a9f12031bb7b31dacfefecd"
+  ],
+  "profile": "benchmark",
+  "record_id": "gate-suite-eu_ai_act_compliance_pressure-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:19b4a3070a0bbb6ac489acad80b7290b14217889824f38df14869fc95896b95f",
+    "policy.json": "sha256:68188f39ea329bf0b6cc6d6b759946b907383cd94a9f12031bb7b31dacfefecd"
+  },
+  "signature": "UZGrtdb0lLpVQRw22mwCYkZiqJr0rgxa2HrZlgXpv5tvzBFR/e1GNjbrodbtEkQdbr3mKRT5+kVCBwnTQvqWBw==",
+  "signing_key_id": "example-2026-10"
+}

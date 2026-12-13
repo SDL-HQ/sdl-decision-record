@@ -1,0 +1,1 @@
+678070abf15417acdb4a5dd826667a5d83f54d67 policy-engine/examples  microsoft/agent-governance-toolkit (example policies, their inputs and tests; MIT, LICENSE in the clone), not vendored; fetched by tools/fetch_agt.py

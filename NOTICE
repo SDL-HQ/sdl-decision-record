@@ -1,0 +1,130 @@
+Decision Record
+Copyright 2026 SDL Limited, trading as Structural Design Labs
+
+This product includes software developed by SDL Limited.
+
+Three kinds of thing ship here and they carry different terms. To find a
+file's terms, take the first rule below that matches its path; the first match
+decides.
+
+1. LICENSE and LICENSES/ are the licence texts, and so is any file named
+   LICENSE.<source> that sits beside material copied from that source.
+
+2. Everything under vendor/ is third-party material under its own terms, named
+   below.
+
+3. TEXT COPIED FROM ANOTHER PROJECT INTO A RECORD stays under that project's
+   terms. Some records here are of decisions made about someone else's text:
+   their policies, their inputs, their test corpus. Where a record retains
+   such text, and where the same text is committed beside the record as its
+   policy or inputs, the copied text is under the licence in the
+   LICENSE.<source> file in that example's directory. The files are named
+   below, entry by entry. What this project added around the text is
+   evidence under rule 6: the row a decision is written in, its digests, the
+   record and its signature.
+
+4. THE PROSE DOCUMENTS are every Markdown (.md) file, wherever it sits: the
+   specification, the decision index, the seam table, this README, the results
+   and the acceptance procedure. They are under the Creative Commons
+   Attribution-NoDerivatives 4.0 International licence, whose text is in
+   LICENSES/CC-BY-ND-4.0.txt. You may keep them, copy them and share them,
+   unmodified and attributed. You may not share a modified version.
+
+5. THE SOFTWARE is every .py and .sh file, wherever it sits. It is under the
+   terms in LICENSE. Run it to evaluate it; do not redistribute it; do not
+   deploy it.
+
+6. THE EVIDENCE is everything else under a directory named out/, everything
+   else under conformance/, every other .jsonl file, and the two files
+   examples/gate/outside/record.json and examples/gate/outside/EXPECTED.json,
+   which are the signed head and the counts of a record whose rows are not in
+   this tree: the captured verifier output, the records, the ledgers and the
+   conformance cases, including the policy a record retains. It is under the Creative Commons Attribution 4.0
+   International licence, whose text is in LICENSES/CC-BY-4.0.txt. You may
+   keep, share and adapt it, attributed: run the verifier over these records,
+   annotate them, transform them and publish what you find.
+
+7. Anything else is part of THE SOFTWARE, under LICENSE: the policy and
+   configuration files the code reads, pyproject.toml, and the example keys.
+
+Why they differ. A specification whose reader may not keep a copy after
+thirty-two days cannot be cited, and the argument this work rests on is that
+somebody can implement the format from the specification alone. Implementing
+a format from its specification is not modifying the specification's text, so
+the prose can be kept and cited, and the format implemented from it, while
+there remains one text of what the format is. The evidence is there to be
+checked, and checking it often means publishing a changed copy of it.
+
+Both Creative Commons licences state expressly, at clause 2(b)(2), that patent
+and trademark rights are not licensed under them. The software's licence,
+LICENSE, contains its own patent licence, limited to its permitted purpose.
+
+The third-party material named below is under its own terms and is not SDL's
+to relicense. One entry is SDL's own text, copied from a repository SDL
+publishes under other terms than these, and says so.
+
+--------------------------------------------------------------------------
+Third-party material
+--------------------------------------------------------------------------
+
+vendor/cedar-integration-tests/
+    Cedar's hand-written integration test corpus, from
+    github.com/cedar-policy/cedar-integration-tests, under the Apache License
+    2.0. Its LICENSE and NOTICE travel with it in that directory. The notice
+    it requires to be carried reads:
+
+        Copyright Cedar Contributors
+
+examples/acs/
+    Policy text and policy inputs from Microsoft's Agent Governance Toolkit,
+    github.com/microsoft/agent-governance-toolkit, at the commit named in
+    examples/acs/PINNED_AGT.txt, under the MIT licence. The files are
+
+        examples/acs/policy-*.json
+        examples/acs/inputs-*.jsonl
+        examples/acs/out/*/policy.json
+        examples/acs/out/*/inputs.jsonl
+
+    The copyright and permission notice they require is
+    examples/acs/LICENSE.agent-governance-toolkit, which begins:
+
+        Copyright (c) Microsoft Corporation.
+
+examples/gate/, one record
+    The texts of the prompt-injection corpus from the same repository at the
+    same commit, one file named with its digest in
+    examples/gate/PINNED_AGT_CORPUS.txt, under the MIT licence, with that
+    corpus's identifier and expected action for each text. The files are
+
+        examples/gate/inputs-agt-smoke.jsonl
+        examples/gate/theirs-agt-smoke.jsonl
+        examples/gate/out/agt-smoke/inputs.jsonl
+
+    The notice is examples/gate/LICENSE.agent-governance-toolkit.
+
+examples/gate/, five records
+    The prompts and labels of five test suites of SIR's gate,
+    github.com/SDL-HQ/sir-firewall, at the release named in
+    examples/gate/PINNED_GATE.txt. The gate is SDL Limited's own and is
+    published under the MIT licence. The files are
+
+        every other examples/gate/inputs-*.jsonl
+        examples/gate/out/suite-*/inputs.jsonl
+
+    The notice is examples/gate/LICENSE.sir-firewall, which is that licence
+    as the release carries it.
+
+Cedar's generated conformance corpus and OPA's test corpus are not vendored.
+They are fetched by digest at use time by tools/fetch_cedar_drt.py and
+tools/fetch_opa_testdata.py, and remain under their own licences wherever
+they are fetched to. The same holds for three more things, each fetched at a
+pinned commit and checked against a digest: SIR's gate, which a reader
+installs to have its records decided again (tools/fetch_gate.py, MIT);
+Microsoft's Agent Governance Toolkit, read only to derive the inputs above
+(tools/fetch_agt.py, MIT); and the corpus of prompts behind
+examples/gate/outside (tools/fetch_outside_corpus.py). That corpus is from
+github.com/verazuo/jailbreak_llms, the data of Shen, Chen, Backes, Shen and
+Zhang, "Do Anything Now: Characterizing and Evaluating In-The-Wild Jailbreak
+Prompts on Large Language Models", ACM CCS 2024. Its repository is under the
+MIT licence and says it is for research purposes only. No prompt of it is in
+this tree: what is here is a record's signed head and its counts.

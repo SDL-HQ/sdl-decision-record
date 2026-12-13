@@ -1,0 +1,4 @@
+{"input": {"annotations": {"secret_scan": "secret_present"}, "intervention_point": "post_tool_call", "policy_target": {"value": "logs API_KEY=abcd1234 trailing"}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:00Z"}
+{"input": {"annotations": {"secret_scan": "secret_present"}, "intervention_point": "output", "policy_target": {"value": "before TOKEN=xyz123 after"}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:01Z"}
+{"input": {"annotations": {"content_size": "very_large"}, "intervention_point": "post_tool_call", "policy_target": {"value": "big content"}}, "label": "WARN", "ts": "2026-11-22T00:00:02Z"}
+{"input": {"annotations": {"url_scope": "disallowed_domain"}, "intervention_point": "pre_tool_call", "tool": {"name": "http_fetch"}}, "label": "DENY", "ts": "2026-11-22T00:00:03Z"}

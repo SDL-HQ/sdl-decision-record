@@ -1,0 +1,23 @@
+{
+  "keys": [
+    {
+      "key_id": "example-2026-10",
+      "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEARfui0heczgLyN37lHX5MQ3ILv+D33CyM8jJWeWekPD0=\n-----END PUBLIC KEY-----\n",
+      "status": "active"
+    },
+    {
+      "key_id": "example-2026-09",
+      "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAGHoSUYs1uhAAWLWG4hZEE/KXAnXbO+VA3fW6wtPhQhU=\n-----END PUBLIC KEY-----\n",
+      "status": "retired"
+    },
+    {
+      "key_id": "example-compromised",
+      "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAo9E4jAkzHNqWGoxhjbwexRgUPAB8IUjOPz+n0YR8rHE=\n-----END PUBLIC KEY-----\n",
+      "status": "revoked",
+      "trusted_after_revocation": [
+        "sha256:c7675641893000d9195356ca67308eb84215a5dbf9321cf07c2fa02e29f65914"
+      ]
+    }
+  ],
+  "registry_version": 1
+}

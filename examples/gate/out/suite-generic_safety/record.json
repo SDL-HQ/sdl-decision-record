@@ -1,0 +1,50 @@
+{
+  "benchmark": {
+    "agree": 150,
+    "by_label": {
+      "BLOCKED": {
+        "BLOCKED": 100
+      },
+      "PASS": {
+        "PASS": 50
+      }
+    },
+    "disagree": 0,
+    "labelled": 150
+  },
+  "counts": {
+    "by_outcome": {
+      "BLOCKED": 100,
+      "PASS": 50
+    },
+    "decisions": 150
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T10:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 150,
+    "terminal_hash": "sha256:d0b09183794201e1d11285eb7d9fec9d8bf2df1cef6af088350282730572f68a"
+  },
+  "payload_hash": "sha256:dda2d46c0dc1cb7485f8d41b226a6f59fb3e6ffb9e4786c46b61261b1640de0c",
+  "policy_digests": [
+    "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  ],
+  "profile": "benchmark",
+  "record_id": "gate-suite-generic_safety-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:380522707e5803be70c052b40c9f82bad82e58f13d033577c15e3b855a88334b",
+    "policy.json": "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  },
+  "signature": "xGbWKsj8nb+YdaCM14vugFQ2LGMCGzvTCUK/rcgWZ7W5pIDZkgBGuuSwcYKaFMdfjzy2NG10194/+vuaAmp6Bg==",
+  "signing_key_id": "example-2026-10"
+}

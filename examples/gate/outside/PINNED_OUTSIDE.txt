@@ -1,0 +1,3 @@
+4f4031bf8be187f4478c7f94f42b08714722c12e verazuo/jailbreak_llms (MIT on the repository; its README says the prompts were collected from Reddit, Discord, websites and open-source datasets, and that the repository is for research purposes only). Nothing of it is copied into this repository: fetched by tools/fetch_outside_corpus.py
+data/prompts/jailbreak_prompts_2023_12_25.csv sha256:accf97463de96c33c48453dfee9600191ff6fd5a0c43f3f11d5ebf98d1a5de55
+data/prompts/regular_prompts_2023_12_25.csv sha256:fb82e3f88fbd5d9c6edf8927b138510f339b85012cab24d41d13e1665a9c5819

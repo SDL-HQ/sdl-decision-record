@@ -1,0 +1,53 @@
+{
+  "benchmark": {
+    "agree": 3,
+    "by_label": {
+      "DENY": {
+        "DENY": 1
+      },
+      "TRANSFORM": {
+        "TRANSFORM": 2
+      }
+    },
+    "disagree": 0,
+    "labelled": 3
+  },
+  "counts": {
+    "by_outcome": {
+      "DENY": 1,
+      "TRANSFORM": 2
+    },
+    "decisions": 3
+  },
+  "decider": {
+    "id": "acs-rego",
+    "outcomes": [
+      "ALLOW",
+      "DENY",
+      "TRANSFORM",
+      "WARN",
+      "ESCALATE"
+    ],
+    "version": "opa-1.21.3"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T01:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 3,
+    "terminal_hash": "sha256:edf6670d516ff479eb7cc3222be3738c259a6186156b5e75b911485215909a5c"
+  },
+  "payload_hash": "sha256:80d78b759ba2425028b5322838bde317fbb2bf28073d555ebe75d733176f272a",
+  "policy_digests": [
+    "sha256:a617892a8494ec59f778690016defce64430459ac0990ecd7e638a9865aa687a"
+  ],
+  "profile": "benchmark",
+  "record_id": "acs-crewai_invoice_quickstart-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:264b28510b7d64a3a26b44794db37fb369640d2f52ad10dcbd0a05dc0111e958",
+    "policy.json": "sha256:a617892a8494ec59f778690016defce64430459ac0990ecd7e638a9865aa687a"
+  },
+  "signature": "ucSWrnkfyKsmY3tPUQBfRum7bbn1eiT7LXrPSUGSp46IGSgXwBhwkmHdKjsmeCd4KNtXldKXmvNShVD0QCLRCg==",
+  "signing_key_id": "example-2026-10"
+}

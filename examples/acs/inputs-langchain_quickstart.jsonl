@@ -1,0 +1,3 @@
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "ssn 123-45-6789 here"}}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:00Z"}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "card 4111 1111 1111 1111 used"}}}, "label": "TRANSFORM", "ts": "2026-11-22T00:00:01Z"}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {"path": "/etc/passwd"}}, "tool": {"name": "read_file"}}, "label": "DENY", "ts": "2026-11-22T00:00:02Z"}

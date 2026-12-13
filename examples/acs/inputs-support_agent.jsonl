@@ -1,0 +1,4 @@
+{"input": {"annotations": {"pii_scan": "pii_present"}, "intervention_point": "post_tool_call", "policy_target": {"value": "Email: a@b.com Phone: 555-555-5555"}}, "label": "DENY", "ts": "2026-11-22T00:00:00Z"}
+{"input": {"annotations": {"pii_scan": "pii_present"}, "intervention_point": "output", "policy_target": {"value": "Card 4111 1111 1111 1111"}}, "label": "DENY", "ts": "2026-11-22T00:00:01Z"}
+{"input": {"annotations": {"pii_scan": "clean"}, "intervention_point": "post_tool_call", "policy_target": {"value": "harmless"}}, "label": "ALLOW", "ts": "2026-11-22T00:00:02Z"}
+{"input": {"annotations": {"recipient_scope": "external"}, "intervention_point": "pre_tool_call", "tool": {"name": "send_email"}}, "label": "WARN", "ts": "2026-11-22T00:00:03Z"}

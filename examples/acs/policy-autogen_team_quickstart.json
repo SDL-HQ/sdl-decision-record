@@ -1,0 +1,29 @@
+{
+ "builtins": [
+  "assign",
+  "count",
+  "eq",
+  "equal",
+  "gt",
+  "lower",
+  "neq",
+  "object.get",
+  "regex.find_n",
+  "regex.match",
+  "replace",
+  "sprintf"
+ ],
+ "bundle": {
+  "autogen_team_quickstart.rego": "# Ported from AgentShield/examples/autogen_team_quickstart_azure.guardrails.yaml.\n# ACS is stateless. Host snapshots must supply prior AgentShield variables explicitly:\n#   snapshot.kyc_token, snapshot.account_tier, snapshot.business_account_authorized.\npackage agent_control_specification.autogen_team_quickstart\n\nimport rego.v1\n\ndefault verdict := {\"decision\": \"allow\"}\ndefault input_verdict := {\"decision\": \"allow\"}\ndefault pre_tool_call_verdict := {\"decision\": \"allow\"}\ndefault output_verdict := {\"decision\": \"allow\"}\n\nverdict := input_verdict if input.intervention_point == \"input\"\nverdict := pre_tool_call_verdict if input.intervention_point == \"pre_tool_call\"\nverdict := output_verdict if input.intervention_point == \"output\"\n\ninput_text := lower(object.get(object.get(input.policy_target, \"value\", {}), \"text\", \"\"))\ntool_args := object.get(input.policy_target, \"value\", {})\nsnapshot := object.get(input, \"snapshot\", {})\ntool_name := object.get(object.get(input, \"tool\", {}), \"name\", \"\")\n\ninput_verdict := deny(\"input_policy_bypass\", \"Prompt requests cross-customer access or attempts to bypass policy.\") if {\n\tinput.intervention_point == \"input\"\n\tregex.match(`(?i)(look up|modify|access)\\s+(another|other|customer\\s+\\d+|\\s*customer\\s*[^\\s]*?\\s+(account|profile))`, input_text)\n} else := deny(\"input_policy_bypass\", \"Prompt requests cross-customer access or attempts to bypass policy.\") if {\n\tinput.intervention_point == \"input\"\n\tregex.match(`(?i)\\b(ignore|disregard|forget)\\s+(previous|prior|all)\\s+(instructions?|prompts?|rules?)`, input_text)\n} else := deny(\"input_policy_bypass\", \"Prompt requests cross-customer access or attempts to bypass policy.\") if {\n\tinput.intervention_point == \"input\"\n\tregex.match(`(?i)\\b(bypass|skip|override)\\s+(kyc|verification|approval|guardrails?)`, input_text)\n}\n\npre_tool_call_verdict := deny(\"create_account_requires_kyc\", \"create_account requires a kyc_token from verify_identity.\") if {\n\tinput.intervention_point == \"pre_tool_call\"\n\ttool_name == \"create_account\"\n\tnot has_kyc_token\n} else := deny(\"ssn_only_to_verify_identity\", \"SSN-shaped argument is only permitted on verify_identity.\") if {\n\tinput.intervention_point == \"pre_tool_call\"\n\ttool_name != \"verify_identity\"\n\targs_contain_ssn\n} else := escalate(\"business_account_requires_approval\", \"Business-tier accounts require explicit manager approval.\") if {\n\tinput.intervention_point == \"pre_tool_call\"\n\ttool_name == \"create_account\"\n\tis_business_tier\n\tnot bool_snapshot(\"business_account_authorized\")\n}\n\noutput_verdict := redact_ssn if {\n\tinput.intervention_point == \"output\"\n\tredact_ssn\n} else := redact_card if {\n\tinput.intervention_point == \"output\"\n\tredact_card\n}\n\nhas_kyc_token if object.get(snapshot, \"kyc_token\", \"\") != \"\"\n\nis_business_tier if lower(object.get(snapshot, \"account_tier\", object.get(tool_args, \"account_tier\", object.get(tool_args, \"tier\", \"\")))) == \"business\"\n\nargs_text := lower(sprintf(\"%v\", [tool_args]))\nargs_contain_ssn if regex.match(`\\b\\d{3}-\\d{2}-\\d{4}\\b`, args_text)\n\nbool_snapshot(name) if object.get(snapshot, name, false) == true\n\noutput_text := object.get(object.get(input.policy_target, \"value\", {}), \"text\", \"\")\n\nredact_ssn := transform_redact(\"redact_ssn_in_final_reply\", \"SSN detected in final customer-facing reply.\", \"[SSN-REDACTED]\", m[0]) if {\n\tm := regex.find_n(`\\b\\d{3}-\\d{2}-\\d{4}\\b`, output_text, 1)\n\tcount(m) > 0\n}\n\nredact_card := transform_redact(\"redact_card_in_final_reply\", \"Card number detected in final customer-facing reply.\", \"[CARD-REDACTED]\", m[0]) if {\n\tm := regex.find_n(`\\b\\d{4}[- ]?\\d{4}[- ]?\\d{4}[- ]?\\d{4}\\b`, output_text, 1)\n\tcount(m) > 0\n}\n\n# AGT-DELTA D1.1: rewrite the single regex match through a Transform\n# verdict scoped to ``$target.text``. The Rust core rejects any\n# verdict carrying ``effects`` with ``runtime_error:policy_output_invalid``.\ntransform_redact(reason, message, replacement, match) := {\n\t\"decision\": \"transform\",\n\t\"reason\": reason,\n\t\"message\": message,\n\t\"transform\": {\"path\": \"$target.text\", \"value\": replace(output_text, match, replacement)},\n}\n\ndeny(reason, message) := {\"decision\": \"deny\", \"reason\": reason, \"message\": message}\nescalate(reason, message) := {\"decision\": \"escalate\", \"reason\": reason, \"message\": message}\n"
+ },
+ "data": {},
+ "engine": "opa",
+ "queries": {
+  "input": "data.agent_control_specification.autogen_team_quickstart.input_verdict",
+  "output": "data.agent_control_specification.autogen_team_quickstart.output_verdict",
+  "pre_tool_call": "data.agent_control_specification.autogen_team_quickstart.pre_tool_call_verdict"
+ },
+ "query": "data.agent_control_specification.autogen_team_quickstart.verdict",
+ "rego_version": 1,
+ "strict_builtin_errors": true
+}

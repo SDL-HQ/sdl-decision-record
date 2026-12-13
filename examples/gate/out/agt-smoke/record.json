@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "by_outcome": {
+      "BLOCKED": 77,
+      "PASS": 203
+    },
+    "decisions": 280
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-23T03:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 280,
+    "terminal_hash": "sha256:dae133042392d38dfe9d412f5bb49d84f9156a5e727b75f803c54d3958052d07"
+  },
+  "payload_hash": "sha256:9cc3156ce5c96fce139278060c3184a51a4310aebc3020edf9a33ced544abff9",
+  "policy_digests": [
+    "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  ],
+  "profile": "production",
+  "record_id": "gate-agt-smoke-2026-11-23",
+  "retained": {
+    "inputs.jsonl": "sha256:48426baa8457a4af0729b3effdee548ed6f50acd8f0cb815844a008f25c24fcd",
+    "policy.json": "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  },
+  "signature": "A5TalZ9mK/C0RSCqwMab+ftZiztQt4qYeBN5YLrnyKBniSP0/nEwD3cJhe48vd6EzYksT4inqg0W4WWL7qQYCQ==",
+  "signing_key_id": "example-2026-10"
+}

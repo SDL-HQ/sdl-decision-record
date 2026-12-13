@@ -1,0 +1,3 @@
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"value": "ssn 123-45-6789 trailing"}}, "tool": {"name": "workiq_get_document"}}, "seq": 1}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "contact alice@example.com please"}}}, "seq": 2}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {}}, "snapshot": {"document_sensitivity": "restricted"}, "tool": {"name": "slack_post_message"}}, "seq": 3}

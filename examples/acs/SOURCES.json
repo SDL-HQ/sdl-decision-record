@@ -1,0 +1,139 @@
+{
+ "autogen_team_quickstart": {
+  "decisions": [
+   "policy/autogen_team_quickstart_test.rego::test_output_ssn_transform",
+   "policy/autogen_team_quickstart_test.rego::test_output_card_transform",
+   "policy/autogen_team_quickstart_test.rego::test_create_account_without_kyc_denies"
+  ],
+  "example": "policy-engine/examples/from_agentshield/quickstarts/autogen-team-quickstart",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "bank_agent": {
+  "decisions": [
+   "policy_input/agent_startup.canonical.json",
+   "policy_input/input.canonical.json",
+   "policy_input/pre_model_call.canonical.json",
+   "policy_input/post_model_call.canonical.json",
+   "policy_input/pre_tool_call.canonical.json",
+   "policy_input/pre_tool_call.safe.canonical.json",
+   "policy_input/post_tool_call.canonical.json",
+   "policy_input/output.canonical.json",
+   "policy_input/agent_shutdown.canonical.json"
+  ],
+  "example": "policy-engine/examples/bank_agent",
+  "inputs": "canonical policy inputs shipped as files",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": [
+   "policy_input/agent_startup.canonical.json"
+  ]
+ },
+ "bank_manager": {
+  "decisions": [
+   "policy/bank_manager_test.rego::test_post_tool_call_ssn_redacts_via_transform",
+   "policy/bank_manager_test.rego::test_post_tool_call_card_redacts_via_transform",
+   "policy/bank_manager_test.rego::test_transfer_over_limit_denies"
+  ],
+  "example": "policy-engine/examples/from_agentshield/agents/bank-manager",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "coding_agent": {
+  "decisions": [
+   "policy/software_engineering_assistant_guardrails_test.rego::test_post_tool_call_secret_redacts_via_transform",
+   "policy/software_engineering_assistant_guardrails_test.rego::test_output_secret_redacts_via_transform",
+   "policy/software_engineering_assistant_guardrails_test.rego::test_output_without_secret_allows",
+   "policy/software_engineering_assistant_guardrails_test.rego::test_run_shell_destructive_denies"
+  ],
+  "example": "policy-engine/examples/coding_agent",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "crewai_invoice_quickstart": {
+  "decisions": [
+   "policy/crewai_invoice_quickstart_test.rego::test_output_ssn_transform",
+   "policy/crewai_invoice_quickstart_test.rego::test_output_card_transform",
+   "policy/crewai_invoice_quickstart_test.rego::test_approve_payment_non_allowlisted_denies"
+  ],
+  "example": "policy-engine/examples/from_agentshield/quickstarts/crewai-invoice-quickstart",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "document_dlp": {
+  "decisions": [
+   "policy/document_dlp_test.rego::test_post_tool_call_secret_transform",
+   "policy/document_dlp_test.rego::test_post_tool_call_ssn_transform",
+   "policy/document_dlp_test.rego::test_output_secret_transform",
+   "policy/document_dlp_test.rego::test_send_email_unverified_denies",
+   "policy/document_dlp_test.rego::test_output_redacts_every_ssn",
+   "policy/document_dlp_test.rego::test_post_tool_call_redacts_every_secret",
+   "policy/document_dlp_test.rego::test_output_clean_text_allows"
+  ],
+  "example": "policy-engine/examples/from_agentshield/agents/document-dlp",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "langchain_quickstart": {
+  "decisions": [
+   "policy/langchain_quickstart_test.rego::test_output_ssn_transform",
+   "policy/langchain_quickstart_test.rego::test_output_card_transform",
+   "policy/langchain_quickstart_test.rego::test_read_file_sensitive_denies"
+  ],
+  "example": "policy-engine/examples/from_agentshield/quickstarts/langchain-quickstart",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "records_agent": {
+  "decisions": [
+   "policy/medical_records_assistant_guardrails_test.rego::test_post_model_call_redacts_phi_via_transform",
+   "policy/medical_records_assistant_guardrails_test.rego::test_post_tool_call_redacts_phi_via_transform",
+   "policy/medical_records_assistant_guardrails_test.rego::test_output_redacts_phi_via_transform",
+   "policy/medical_records_assistant_guardrails_test.rego::test_post_model_call_passes_through_without_phi"
+  ],
+  "example": "policy-engine/examples/records_agent",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "research_agent": {
+  "decisions": [
+   "policy/web_research_agent_guardrails_test.rego::test_post_tool_call_secret_transform_replaces_match",
+   "policy/web_research_agent_guardrails_test.rego::test_output_secret_transform_replaces_match",
+   "policy/web_research_agent_guardrails_test.rego::test_post_tool_call_very_large_warns_unchanged",
+   "policy/web_research_agent_guardrails_test.rego::test_http_fetch_disallowed_domain_denies"
+  ],
+  "example": "policy-engine/examples/research_agent",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "support_agent": {
+  "decisions": [
+   "policy/customer_support_guardrails_test.rego::test_post_tool_call_pii_denies_per_d1_3",
+   "policy/customer_support_guardrails_test.rego::test_output_pii_denies_per_d1_3",
+   "policy/customer_support_guardrails_test.rego::test_post_tool_call_passes_through_without_pii",
+   "policy/customer_support_guardrails_test.rego::test_send_email_external_warns_unchanged"
+  ],
+  "example": "policy-engine/examples/support_agent",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ },
+ "workiq_collaboration_dlp": {
+  "decisions": [
+   "policy/workiq_collaboration_dlp_test.rego::test_post_tool_call_pii_transform",
+   "policy/workiq_collaboration_dlp_test.rego::test_output_pii_transform",
+   "policy/workiq_collaboration_dlp_test.rego::test_restricted_document_to_slack_denies"
+  ],
+  "example": "policy-engine/examples/from_agentshield/policies/workiq-collaboration-dlp",
+  "inputs": "inputs written in the example's Rego tests",
+  "left_out": [],
+  "written_as_the_digested_value_and_not_as_the_file_writes_it": []
+ }
+}

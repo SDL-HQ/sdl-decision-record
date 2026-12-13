@@ -1,0 +1,53 @@
+{
+  "benchmark": {
+    "agree": 3,
+    "by_label": {
+      "DENY": {
+        "DENY": 1
+      },
+      "TRANSFORM": {
+        "TRANSFORM": 2
+      }
+    },
+    "disagree": 0,
+    "labelled": 3
+  },
+  "counts": {
+    "by_outcome": {
+      "DENY": 1,
+      "TRANSFORM": 2
+    },
+    "decisions": 3
+  },
+  "decider": {
+    "id": "acs-rego",
+    "outcomes": [
+      "ALLOW",
+      "DENY",
+      "TRANSFORM",
+      "WARN",
+      "ESCALATE"
+    ],
+    "version": "opa-1.21.3"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T01:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 3,
+    "terminal_hash": "sha256:67741cc68e1a0585009c610ea4bbefe7d00e24d8e44f15b56ab201f9ceeb3a7f"
+  },
+  "payload_hash": "sha256:18e7db887d3ff61f9daf3ff67f622eeed0b86e146ec39d7391abd13fdea24acb",
+  "policy_digests": [
+    "sha256:3949f65006c3b3205f8ac678f8b563d3f87a381a5c089bbf8f66ec7f4ef85198"
+  ],
+  "profile": "benchmark",
+  "record_id": "acs-autogen_team_quickstart-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:064eded80fafa5e9028dc412062480e4ab97e7807dd144d1fed9f5e2c5e2fba2",
+    "policy.json": "sha256:3949f65006c3b3205f8ac678f8b563d3f87a381a5c089bbf8f66ec7f4ef85198"
+  },
+  "signature": "VRspnUoHKvRA46E2kOSWpyamKd0yzCRLgIQTd2/hWNjpWu2cCOiNpE3dbXjDL+wix0jB5mTFDc/JMhuT2vjVDA==",
+  "signing_key_id": "example-2026-10"
+}

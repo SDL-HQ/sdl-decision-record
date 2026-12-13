@@ -1,0 +1,2216 @@
+{
+ "agree_decision_reason_and_error_presence": 3970,
+ "by_outcome": {
+  "ERROR": 737,
+  "RESULT": 3360,
+  "UNDEFINED": 250
+ },
+ "corpus": "open-policy-agent/opa v1/test/cases/testdata",
+ "corpus_files_digested": 2333,
+ "disagree": 371,
+ "disagreement_error_kinds": [
+  [
+   "unexpected keyword, must be one of [contains every if in]",
+   156
+  ],
+  [
+   "illegal token",
+   55
+  ],
+  [
+   "undefined function strings.split_n",
+   17
+  ],
+  [
+   "undefined function uri.parse",
+   17
+  ],
+  [
+   "undefined function array.flatten",
+   12
+  ],
+  [
+   "undefined function uri.is_valid",
+   8
+  ],
+  [
+   "numbers.range_step: numbers.range_step: step must be a positive number",
+   2
+  ],
+  [
+   "strings.render_template: template: template:1:2: executing \"template\" ",
+   2
+  ]
+ ],
+ "disagreement_error_kinds_all": [
+  [
+   "unexpected keyword, must be one of [contains every if in]",
+   156
+  ],
+  [
+   "illegal token",
+   55
+  ],
+  [
+   "undefined function strings.split_n",
+   17
+  ],
+  [
+   "undefined function uri.parse",
+   17
+  ],
+  [
+   "undefined function array.flatten",
+   12
+  ],
+  [
+   "undefined function uri.is_valid",
+   8
+  ],
+  [
+   "numbers.range_step: numbers.range_step: step must be a positive number",
+   2
+  ],
+  [
+   "strings.render_template: template: template:1:2: executing \"template\" ",
+   2
+  ],
+  [
+   "strings.render_template: template: template:1:7: executing \"template\" ",
+   2
+  ],
+  [
+   "units.parse: units.parse: could not parse amount to a number",
+   2
+  ],
+  [
+   "unexpected some keyword",
+   2
+  ],
+  [
+   "unexpected identifier token: non-terminated set",
+   1
+  ]
+ ],
+ "disagreement_kinds": {
+  "ERROR|RESULT": 8,
+  "RESULT|ERROR": 235,
+  "RESULT|UNDEFINED": 45,
+  "UNDEFINED|ERROR": 29,
+  "error-differs": 12,
+  "value-differs": 42
+ },
+ "disagreements_loud_sample": [
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten empty array",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten only arrays",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten single item array in array",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten has nesting depth 1",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten mixed types",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 5,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten type error",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "eval_builtin_error",
+     "message": "numbers.range_step: numbers.range_step: step must be a positive number above zero",
+     "text": "test-0.rego:4: eval_builtin_error: numbers.range_step: numbers.range_step: step must be a positive number above zero"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/numbersrangestep/test-numbersrangestep.yaml",
+   "got": [
+    "ERROR",
+    "eval_builtin_error"
+   ],
+   "note": "numbersrangestep/negative",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "eval_builtin_error",
+     "message": "strings.render_template: template: template:1:2: executing \"template\" at <.testvarnotprovided>: map has no entry for key \"testvarnotprovided\"",
+     "text": "test-0.rego:5: eval_builtin_error: strings.render_template: template: template:1:2: executing \"template\" at <.testvarnotprovided>: map has no entry for key \"testvarnotprovided\""
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/rendertemplate/rendertemplate.yaml",
+   "got": [
+    "ERROR",
+    "eval_builtin_error"
+   ],
+   "note": "rendertemplate/missingkey",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "eval_builtin_error",
+     "message": "strings.render_template: template: template:1:7: executing \"template\" at <.foo>: map has no entry for key \"foo\"",
+     "text": "test-0.rego:7: eval_builtin_error: strings.render_template: template: template:1:7: executing \"template\" at <.foo>: map has no entry for key \"foo\""
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v0/rendertemplate/rendertemplate.yaml",
+   "got": [
+    "ERROR",
+    "eval_builtin_error"
+   ],
+   "note": "rendertemplate/missingmultiplekeys",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/leading zero in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8b8adb817a719648db6e8c2"
+   ],
+   "note": "semvercompare/leading zero in a numeric pre-release identifier of operand 2",
+   "result": [
+    "{\"x\":1}"
+   ],
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/empty pre-release section in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  },
+  {
+   "case": 7,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/units/test-parse-bytes-errors.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "note": "units_parse_bytes/exponent too large",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": null
+  },
+  {
+   "case": 7,
+   "errors": [
+    {
+     "code": "eval_builtin_error",
+     "message": "units.parse: units.parse: could not parse amount to a number",
+     "text": "test-0.rego:3: eval_builtin_error: units.parse: units.parse: could not parse amount to a number"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/units/test-parse-units-errors.yaml",
+   "got": [
+    "ERROR",
+    "eval_builtin_error"
+   ],
+   "note": "units_parse/exponent too large",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten empty array",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten only arrays",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten single item array in array",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten has nesting depth 1",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten mixed types",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 5,
+   "errors": [
+    {
+     "code": "rego_type_error",
+     "message": "undefined function array.flatten",
+     "text": "test-0.rego:3: rego_type_error: undefined function array.flatten"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v1/array/flatten.yaml",
+   "got": [
+    "ERROR",
+    "rego_type_error"
+   ],
+   "note": "array/flatten type error",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "rego_parse_error",
+     "message": "unexpected keyword, must be one of [contains every if in]",
+     "text": "test-0.rego:2: rego_parse_error: unexpected keyword, must be one of [contains every if in]"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/logic_operators/and_basic.yaml",
+   "got": [
+    "ERROR",
+    "rego_parse_error"
+   ],
+   "note": "logic_op/and/basic: both operands true",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "rego_parse_error",
+     "message": "unexpected keyword, must be one of [contains every if in]",
+     "text": "test-0.rego:2: rego_parse_error: unexpected keyword, must be one of [contains every if in]"
+    }
+   ],
+   "expected": "UNDEFINED",
+   "file": "v1/logic_operators/and_basic.yaml",
+   "got": [
+    "ERROR",
+    "rego_parse_error"
+   ],
+   "note": "logic_op/and/basic: lhs false",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [
+    {
+     "code": "rego_parse_error",
+     "message": "unexpected keyword, must be one of [contains every if in]",
+     "text": "test-0.rego:2: rego_parse_error: unexpected keyword, must be one of [contains every if in]"
+    }
+   ],
+   "expected": "UNDEFINED",
+   "file": "v1/logic_operators/and_basic.yaml",
+   "got": [
+    "ERROR",
+    "rego_parse_error"
+   ],
+   "note": "logic_op/and/basic: rhs false",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "rego_parse_error",
+     "message": "unexpected keyword, must be one of [contains every if in]",
+     "text": "test-0.rego:2: rego_parse_error: unexpected keyword, must be one of [contains every if in]"
+    }
+   ],
+   "expected": "UNDEFINED",
+   "file": "v1/logic_operators/and_basic.yaml",
+   "got": [
+    "ERROR",
+    "rego_parse_error"
+   ],
+   "note": "logic_op/and/basic: both false",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "rego_parse_error",
+     "message": "unexpected keyword, must be one of [contains every if in]",
+     "text": "test-0.rego:2: rego_parse_error: unexpected keyword, must be one of [contains every if in]"
+    }
+   ],
+   "expected": "RESULT",
+   "file": "v1/logic_operators/and_basic.yaml",
+   "got": [
+    "ERROR",
+    "rego_parse_error"
+   ],
+   "note": "logic_op/and/basic: both succeed via input",
+   "result": null,
+   "want": null
+  }
+ ],
+ "disagreements_silent": [
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/single wildcard requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/negated character-list requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/super wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/empty pattern alternative",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/a run of wildcards matches the empty string",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 9,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcards do not cross any of multiple delimiters",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast with arguments",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast inline fragments and type conditions",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast meta fields and introspection",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_and_verify",
+   "file": "v0/graphql/test-graphql-parse-and-verify.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_and_verify/success validation rules are independent case 2",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_and_verify",
+   "file": "v0/graphql/test-graphql-parse-and-verify.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_and_verify/success no unused variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-variables are allowed in args",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 10,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-encoding multibyte characters are supported",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 11,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are on",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 12,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are subscription",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 13,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are true",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 18,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-ast simple query",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 20,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-ast fragment defined variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 21,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values null",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 22,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values strings",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 23,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values list",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 25,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v0/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-large-queries kitchen sink",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_schema",
+   "file": "v0/graphql/test-graphql-parse-schema.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_schema/success-object-types with field arg and default value",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse",
+   "file": "v0/graphql/test-graphql-parse.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse/success validation rules are independent case 2",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse",
+   "file": "v0/graphql/test-graphql-parse.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse/success no unused variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "jsonbuiltins",
+   "file": "v0/jsonbuiltins/test-is-valid.yaml",
+   "got": [
+    "RESULT",
+    "sha256:238e3266522d37633bf7487"
+   ],
+   "kind": "value-differs",
+   "note": "jsonbuiltins/yaml is_valid unreachable content",
+   "result": [
+    "{\"x\":[true,true,true]}"
+   ],
+   "want": [
+    "{\"x\":[false,false,true]}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "reachable_paths",
+   "file": "v0/reachable/test-reachable-paths-0422.yaml",
+   "got": [
+    "RESULT",
+    "sha256:797a4ff78c59bfa81029570"
+   ],
+   "kind": "value-differs",
+   "note": "reachable_paths/shared_ancestor",
+   "result": [
+    "{\"x\":[[\"5\",\"4\"],[\"5\",\"4\",\"3\",\"2\",\"1\"]]}"
+   ],
+   "want": [
+    "{\"x\":[[\"5\",\"4\",\"2\",\"1\"],[\"5\",\"4\",\"3\",\"2\",\"1\"]]}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "reachable_paths",
+   "file": "v0/reachable/test-reachable-paths-1022.yaml",
+   "got": [
+    "RESULT",
+    "sha256:78b9e7a8a9bd71e6697da3f"
+   ],
+   "kind": "value-differs",
+   "note": "reachable_paths/cycle_1022_3",
+   "result": [
+    "{\"x\":[[\"one\",\"five\",\"seven\",\"eight\",\"three\"],[\"one\",\"five\",\"six\"],[\"one\",\"five\",\"six\",\"nine\"],[\"one\",\"two\",\"four\",\"three\"]]}"
+   ],
+   "want": [
+    "{\"x\":[[\"one\",\"five\",\"seven\",\"eight\",\"three\"],[\"one\",\"five\",\"six\",\"nine\"],[\"one\",\"five\",\"six\",\"seven\",\"eight\",\"three\"],[\"one\",\"two\",\"four\",\"three\"]]}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in major version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in minor version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in patch version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in trailing numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty pre-release section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 6,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty build metadata section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 6,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "time",
+   "file": "v0/time/test-time-0950.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "time/parse duration nanos, days",
+   "result": [],
+   "want": [
+    "{\"x\":31536000000000000}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "time",
+   "file": "v0/time/test-time-0950.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "time/parse duration nanos, weeks",
+   "result": [],
+   "want": [
+    "{\"x\":604800000000000}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "time",
+   "file": "v0/time/test-time-0950.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "time/parse duration nanos, years",
+   "result": [],
+   "want": [
+    "{\"x\":31536000000000000}"
+   ]
+  },
+  {
+   "case": 9,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "time",
+   "file": "v0/time/test-time-0950.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "time/parse duration nanos, multiple-units",
+   "result": [],
+   "want": [
+    "{\"x\":93600000000000}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "aggregates",
+   "file": "v1/aggregates/test-aggregates-bignum.yaml",
+   "got": [
+    "RESULT",
+    "sha256:39ced58401338864b6c1e15"
+   ],
+   "kind": "value-differs",
+   "note": "aggregates/bignum exact (>64-bit integers through sum and product)",
+   "result": [
+    "{\"x\":{\"product_array\":\"36893488147419103230\",\"product_float\":\"3\",\"product_small\":\"24\",\"sum_array\":\"18446744073709551616\",\"sum_float\":\"4\",\"sum_mixed\":\"3.5\",\"sum_set\":\"18446744073709551616\",\"sum_small\":\"6\"}}"
+   ],
+   "want": [
+    "{\"x\":{\"product_array\":\"36893488147419103234\",\"product_float\":\"3\",\"product_small\":\"24\",\"sum_array\":\"18446744073709551618\",\"sum_float\":\"4\",\"sum_mixed\":\"3.5\",\"sum_set\":\"18446744073709551618\",\"sum_small\":\"6\"}}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "aggregates",
+   "file": "v1/aggregates/test-aggregates-bignum.yaml",
+   "got": [
+    "RESULT",
+    "sha256:35a687b3e8078804452ead8"
+   ],
+   "kind": "value-differs",
+   "note": "aggregates/sum integer fast-path overflow (elements fit int64, sum does not)",
+   "result": [
+    "{\"x\":{\"plus_control\":\"9223372036854775808\",\"sum_array\":\"-9223372036854775808\",\"sum_at_limit\":\"9223372036854775807\",\"sum_negative\":\"9223372036854775807\",\"sum_set\":\"-9223372036854775806\"}}"
+   ],
+   "want": [
+    "{\"x\":{\"plus_control\":\"9223372036854775808\",\"sum_array\":\"9223372036854775808\",\"sum_at_limit\":\"9223372036854775807\",\"sum_negative\":\"-9223372036854775809\",\"sum_set\":\"9223372036854775810\"}}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "aggregates",
+   "file": "v1/aggregates/test-membership.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "aggregates/member check set with with both key and value",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "arithmetic",
+   "file": "v1/arithmetic/test-arithmetic-bignum.yaml",
+   "got": [
+    "RESULT",
+    "sha256:90c004fc0dcd85976dd9054"
+   ],
+   "kind": "value-differs",
+   "note": "arithmetic/bignum exact (>64-bit integers through plus, minus, multiply)",
+   "result": [
+    "{\"x\":{\"add\":\"18446744073709551616\",\"big_add\":\"123456789012345678900000000000\",\"float_add\":\"4\",\"float_mul\":\"5\",\"mixed_add\":\"3.5\",\"mul\":\"36893488147419103230\",\"neg_sub\":\"-18446744073709551616\",\"small_add\":\"5\",\"sub\":\"18446744073709551615\"}}"
+   ],
+   "want": [
+    "{\"x\":{\"add\":\"18446744073709551618\",\"big_add\":\"123456789012345678901234567891\",\"float_add\":\"4\",\"float_mul\":\"5\",\"mixed_add\":\"3.5\",\"mul\":\"36893488147419103234\",\"neg_sub\":\"-18446744073709551618\",\"small_add\":\"5\",\"sub\":\"18446744073709551616\"}}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "arithmetic",
+   "file": "v1/arithmetic/test-arithmetic-bignum.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "arithmetic/bignum modulo (divisor a nonzero multiple of 2^64)",
+   "result": [],
+   "want": [
+    "{\"x\":{\"big_dividend\":\"1\",\"neg_pow64\":\"100\",\"nonzero_control\":\"10\",\"pow128\":\"7\",\"pow64\":\"10\",\"pow64_multiple\":\"5\"}}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "baseandvirtualdocs",
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-enumerate-collision.yaml",
+   "got": [
+    "RESULT",
+    "sha256:5005f557da8276e3bfd2d68"
+   ],
+   "kind": "value-differs",
+   "note": "baseandvirtualdocs/enumerate/key in base and virtual doc yielded once",
+   "result": [
+    "{\"x\":[\"b\",\"b\",\"c\"]}"
+   ],
+   "want": [
+    "{\"x\":[\"b\",\"c\"]}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "baseandvirtualdocs",
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-enumerate-collision.yaml",
+   "got": [
+    "RESULT",
+    "sha256:5005f557da8276e3bfd2d68"
+   ],
+   "kind": "value-differs",
+   "note": "baseandvirtualdocs/enumerate/key in base and virtual doc yielded once at data root",
+   "result": [
+    "{\"x\":[\"b\",\"b\",\"c\"]}"
+   ],
+   "want": [
+    "{\"x\":[\"b\",\"c\"]}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "baseandvirtualdocs",
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-enumerate-collision.yaml",
+   "got": [
+    "RESULT",
+    "sha256:a30bb0b6b1830cc885249f6"
+   ],
+   "kind": "value-differs",
+   "note": "baseandvirtualdocs/enumerate/keys only in virtual doc still yielded",
+   "result": [
+    "{\"x\":[\"b\",\"b\",\"c\",\"d\"]}"
+   ],
+   "want": [
+    "{\"x\":[\"b\",\"c\",\"d\"]}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "baseandvirtualdocs",
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-enumerate-collision.yaml",
+   "got": [
+    "RESULT",
+    "sha256:44f1586545c273f1a5708e5"
+   ],
+   "kind": "value-differs",
+   "note": "baseandvirtualdocs/enumerate/key in base and virtual doc yielded once with values",
+   "result": [
+    "{\"x\":[{\"b\":\"interesting\"},{\"b\":\"interesting\"},{\"c\":\"other\"}]}"
+   ],
+   "want": [
+    "{\"x\":[{\"b\":\"interesting\"},{\"c\":\"other\"}]}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/single wildcard requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/negated character-list requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/super wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/empty pattern alternative",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/a run of wildcards matches the empty string",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 9,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcards do not cross any of multiple delimiters",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast with arguments",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast inline fragments and type conditions",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-basic-ast.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-basic-ast meta fields and introspection",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_and_verify",
+   "file": "v1/graphql/test-graphql-parse-and-verify.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_and_verify/success validation rules are independent case 2",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_and_verify",
+   "file": "v1/graphql/test-graphql-parse-and-verify.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_and_verify/success no unused variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-variables are allowed in args",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 10,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-encoding multibyte characters are supported",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 11,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are on",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 12,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are subscription",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 13,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-keywords-allowed-where-names-are true",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 18,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-ast simple query",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 20,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-ast fragment defined variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 21,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values null",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 22,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values strings",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 23,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-values list",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 25,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_query",
+   "file": "v1/graphql/test-graphql-parse-query.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_query/success-large-queries kitchen sink",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse_schema",
+   "file": "v1/graphql/test-graphql-parse-schema.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse_schema/success-object-types with field arg and default value",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse",
+   "file": "v1/graphql/test-graphql-parse.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse/success validation rules are independent case 2",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "graphql_parse",
+   "file": "v1/graphql/test-graphql-parse.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "graphql_parse/success no unused variables",
+   "result": [],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "jsonbuiltins",
+   "file": "v1/jsonbuiltins/test-is-valid.yaml",
+   "got": [
+    "RESULT",
+    "sha256:238e3266522d37633bf7487"
+   ],
+   "kind": "value-differs",
+   "note": "jsonbuiltins/yaml is_valid unreachable content",
+   "result": [
+    "{\"x\":[true,true,true]}"
+   ],
+   "want": [
+    "{\"x\":[false,false,true]}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "undefined-where-corpus-expects-result",
+   "expected": "RESULT",
+   "family": "numbersrangestep",
+   "file": "v1/numbersrangestep/test-numbersrangestep.yaml",
+   "got": [
+    "UNDEFINED",
+    "undefined"
+   ],
+   "kind": "RESULT|UNDEFINED",
+   "note": "numbersrangestep/big int step",
+   "result": [],
+   "want": [
+    "{\"x\":[0]}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "reachable_paths",
+   "file": "v1/reachable/test-reachable-paths-0422.yaml",
+   "got": [
+    "RESULT",
+    "sha256:797a4ff78c59bfa81029570"
+   ],
+   "kind": "value-differs",
+   "note": "reachable_paths/shared_ancestor",
+   "result": [
+    "{\"x\":[[\"5\",\"4\"],[\"5\",\"4\",\"3\",\"2\",\"1\"]]}"
+   ],
+   "want": [
+    "{\"x\":[[\"5\",\"4\",\"2\",\"1\"],[\"5\",\"4\",\"3\",\"2\",\"1\"]]}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "reachable_paths",
+   "file": "v1/reachable/test-reachable-paths-1022.yaml",
+   "got": [
+    "RESULT",
+    "sha256:78b9e7a8a9bd71e6697da3f"
+   ],
+   "kind": "value-differs",
+   "note": "reachable_paths/cycle_1022_3",
+   "result": [
+    "{\"x\":[[\"one\",\"five\",\"seven\",\"eight\",\"three\"],[\"one\",\"five\",\"six\"],[\"one\",\"five\",\"six\",\"nine\"],[\"one\",\"two\",\"four\",\"three\"]]}"
+   ],
+   "want": [
+    "{\"x\":[[\"one\",\"five\",\"seven\",\"eight\",\"three\"],[\"one\",\"five\",\"six\",\"nine\"],[\"one\",\"five\",\"six\",\"seven\",\"eight\",\"three\"],[\"one\",\"two\",\"four\",\"three\"]]}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in major version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in minor version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in patch version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in trailing numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty pre-release section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 6,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty build metadata section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "strings",
+   "file": "v1/strings/test-strings-format-int-bignum.yaml",
+   "got": [
+    "RESULT",
+    "sha256:1fd3c3af10306a4215f8f75"
+   ],
+   "kind": "value-differs",
+   "note": "strings/format_int: bignum exact (>64-bit integer, all bases + negative)",
+   "result": [
+    "{\"x\":{\"b10\":\"18446744073709551616\",\"b16\":\"10000000000000000\",\"b2\":\"10000000000000000000000000000000000000000000000000000000000000000\",\"b8\":\"2000000000000000000000\",\"frac16\":\"f\",\"fracneg16\":\"-f\",\"neg10\":\"-18446744073709551616\",\"neg16\":\"-10000000000000000\"}}"
+   ],
+   "want": [
+    "{\"x\":{\"b10\":\"18446744073709551617\",\"b16\":\"10000000000000001\",\"b2\":\"10000000000000000000000000000000000000000000000000000000000000001\",\"b8\":\"2000000000000000000001\",\"frac16\":\"f\",\"fracneg16\":\"-f\",\"neg10\":\"-18446744073709551617\",\"neg16\":\"-10000000000000001\"}}"
+   ]
+  }
+ ],
+ "engine": "opa-1.8.0",
+ "error_where_corpus_expects_result": 264,
+ "excluded": [
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v0/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v1/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  }
+ ],
+ "files": 2333,
+ "generated_utc": "2026-11-03T07:57:25Z",
+ "loud_by_family": {
+  "array": 12,
+  "logic_op": 140,
+  "negation": 17,
+  "numbersrangestep": 2,
+  "rendertemplate": 4,
+  "semvercompare": 6,
+  "string-interpolation": 57,
+  "strings": 17,
+  "units_parse": 2,
+  "units_parse_bytes": 2,
+  "uribuiltins": 25
+ },
+ "of_which_without_engine_error": 87,
+ "pin": "fa9da828ec764aed7ff0ddb0ea12316edde9a8c9",
+ "requests": 4347,
+ "result_where_corpus_expects_error": 8,
+ "seconds": 48,
+ "silent_boolean_direction": {
+  "false-where-corpus-expects-true": 4,
+  "non-boolean-value": 14,
+  "true-where-corpus-expects-false": 24
+ },
+ "silent_by_family": {
+  "aggregates": 3,
+  "arithmetic": 2,
+  "baseandvirtualdocs": 4,
+  "globmatch": 14,
+  "graphql_parse": 4,
+  "graphql_parse_and_verify": 4,
+  "graphql_parse_query": 28,
+  "graphql_parse_schema": 2,
+  "jsonbuiltins": 2,
+  "numbersrangestep": 1,
+  "reachable_paths": 4,
+  "semverisvalid": 14,
+  "strings": 1,
+  "time": 4
+ }
+}

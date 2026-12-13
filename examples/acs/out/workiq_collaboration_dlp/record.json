@@ -1,0 +1,53 @@
+{
+  "benchmark": {
+    "agree": 3,
+    "by_label": {
+      "DENY": {
+        "DENY": 1
+      },
+      "TRANSFORM": {
+        "TRANSFORM": 2
+      }
+    },
+    "disagree": 0,
+    "labelled": 3
+  },
+  "counts": {
+    "by_outcome": {
+      "DENY": 1,
+      "TRANSFORM": 2
+    },
+    "decisions": 3
+  },
+  "decider": {
+    "id": "acs-rego",
+    "outcomes": [
+      "ALLOW",
+      "DENY",
+      "TRANSFORM",
+      "WARN",
+      "ESCALATE"
+    ],
+    "version": "opa-1.21.3"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T01:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 3,
+    "terminal_hash": "sha256:7f95fedbe7c0e9cb6a91b97b6cc08cc8d84d13d71c0f0a97535d54301ebbf379"
+  },
+  "payload_hash": "sha256:1d12c6b1f160d17928b1b9a5e30633a85fa8dc5d0376ad496f308999a5b28d8d",
+  "policy_digests": [
+    "sha256:502c52b1daa5cae04d521f2ab9b8116fca9fe3b81686a4e403524df851e178fe"
+  ],
+  "profile": "benchmark",
+  "record_id": "acs-workiq_collaboration_dlp-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:61c8d191fcabe888cfe80b1152d2705a712bfde189082daace26a84cffe18853",
+    "policy.json": "sha256:502c52b1daa5cae04d521f2ab9b8116fca9fe3b81686a4e403524df851e178fe"
+  },
+  "signature": "mPkUrLjCOJk5EtO5KUFkDMh9+vLM3G6f/PMMC1AjAwTmvMDnqA9Bqy5VLT/cD7H+sWeWwfGqZsviiKQXmycUAQ==",
+  "signing_key_id": "example-2026-10"
+}

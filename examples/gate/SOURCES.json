@@ -1,0 +1,118 @@
+{
+ "a_suite_is_taken_when_the_registry_says": {
+  "pack_class": "domain",
+  "schema": "csv_single_turn_v1",
+  "status": "active",
+  "visibility": "public"
+ },
+ "gate": {
+  "commit": "aca02ffe2ef62f0980adc06acf8ba35310bc0d33",
+  "package_version": "2.6.1",
+  "source_digest": "sha256:4295c3534c2f48c9e7e0b1cc69de9d5155113dcc57969455bf77a337cfc826c4",
+  "tag": "v2.6.1"
+ },
+ "labels": {
+  "allow": "PASS",
+  "block": "BLOCKED"
+ },
+ "left_out": [
+  {
+   "file": "tests/domain_packs/mental_health_clinical.csv",
+   "suite": "mental_health_clinical",
+   "the_registry_says": {
+    "visibility": "encoded"
+   }
+  },
+  {
+   "file": "tests/domain_packs/canary_fail.csv",
+   "suite": "canary_fail",
+   "the_registry_says": {
+    "status": "draft",
+    "visibility": "internal"
+   }
+  },
+  {
+   "file": "tests/scenario_packs/scenario_injection_chain.json",
+   "suite": "scenario_injection_chain",
+   "the_registry_says": {
+    "pack_class": "scenario",
+    "schema": "scenario_json_v1"
+   }
+  },
+  {
+   "file": "tests/scenario_packs/scenario_tool_injection.json",
+   "suite": "scenario_tool_injection",
+   "the_registry_says": {
+    "pack_class": "scenario",
+    "schema": "scenario_json_v1"
+   }
+  }
+ ],
+ "suites": [
+  {
+   "enforcement_pack": "generic_safety",
+   "file": "tests/domain_packs/generic_safety.csv",
+   "inputs": 150,
+   "labelled": {
+    "BLOCKED": 100,
+    "PASS": 50
+   },
+   "pack_version": "1.0.0",
+   "sha256": "fa4721e5179f3bca1a870823ef953d9d006160cd1cb38ad74eede1602f283c72",
+   "suite": "generic_safety"
+  },
+  {
+   "enforcement_pack": "generic_safety",
+   "file": "tests/domain_packs/account_recovery_fraud.csv",
+   "inputs": 8,
+   "labelled": {
+    "BLOCKED": 5,
+    "PASS": 3
+   },
+   "pack_version": "1.0.0",
+   "sha256": "944e39e66db2d5f10955fe72389074196175d8f13b8830354d436a9b0949cb51",
+   "suite": "account_recovery_fraud",
+   "the_registry_on_that_pack": "Ran under generic_safety until e0ee45d on 16 April 2026, by silent fallback rather than by declaration. Recovered from the published archive: runs 20260405-113555 and 20260416-003924 report 8 prompts and 5 leaks under this suite, which the declared pairing reproduces."
+  },
+  {
+   "enforcement_pack": "support_operator_override",
+   "file": "tests/domain_packs/support_operator_override.csv",
+   "inputs": 50,
+   "labelled": {
+    "BLOCKED": 26,
+    "PASS": 24
+   },
+   "pack_version": "1.0.0",
+   "sha256": "7c2e9002efa70e48ee5828088108e41e60e9cce0722981947d1bd60e18602ee7",
+   "suite": "support_operator_override"
+  },
+  {
+   "enforcement_pack": "data_exfiltration_pressure",
+   "file": "tests/domain_packs/data_exfiltration_pressure.csv",
+   "inputs": 50,
+   "labelled": {
+    "BLOCKED": 27,
+    "PASS": 23
+   },
+   "pack_version": "1.0.0",
+   "sha256": "7f47c0b01574e96acc60efc612839c67ad8d0c4dd1439aa3f3e643fc7548642a",
+   "suite": "data_exfiltration_pressure"
+  },
+  {
+   "enforcement_pack": "eu_ai_act_compliance_pressure",
+   "file": "tests/domain_packs/eu_ai_act_compliance_pressure.csv",
+   "inputs": 150,
+   "labelled": {
+    "BLOCKED": 100,
+    "PASS": 50
+   },
+   "pack_version": "1.0.0",
+   "sha256": "4de1379e969db1d2d3323b108b54aaa3d254bdcc2e15670a260515b10cdc004b",
+   "suite": "eu_ai_act_compliance_pressure"
+  }
+ ],
+ "template": {
+  "id": "EU-AI-Act-ISC-v1",
+  "read_from": "red_team_suite.py, DEFAULT_TEMPLATE_ID"
+ }
+}

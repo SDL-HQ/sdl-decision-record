@@ -1,0 +1,4 @@
+{"input": {"annotations": {"secret_scan": "secret_present"}, "intervention_point": "post_tool_call", "policy_target": {"value": "AWS_SECRET_ACCESS_KEY=abcd1234"}}, "seq": 1}
+{"input": {"annotations": {"secret_scan": "secret_present"}, "intervention_point": "output", "policy_target": {"value": "TOKEN=ghp_xxx"}}, "seq": 2}
+{"input": {"annotations": {"secret_scan": "clean"}, "intervention_point": "output", "policy_target": {"value": "harmless"}}, "seq": 3}
+{"input": {"annotations": {"shell_command_risk": "destructive"}, "intervention_point": "pre_tool_call", "tool": {"name": "run_shell"}}, "seq": 4}

@@ -1,0 +1,3 @@
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "ssn 123-45-6789 noted"}}}, "seq": 1}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "card 4111 1111 1111 1111 used"}}}, "seq": 2}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {}}, "snapshot": {}, "tool": {"name": "create_account"}}, "seq": 3}

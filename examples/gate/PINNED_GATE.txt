@@ -1,0 +1,1 @@
+aca02ffe2ef62f0980adc06acf8ba35310bc0d33 v2.6.1  SDL-HQ/sir-firewall (the gate, package version 2.6.1; MIT, LICENSE in the clone), not vendored; fetched by tools/fetch_gate.py and installed from the clone with pip install -e

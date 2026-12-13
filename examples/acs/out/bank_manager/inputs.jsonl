@@ -1,0 +1,3 @@
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"text": "customer SSN 123-45-6789 file"}}, "tool": {"name": "lookup_customer"}}, "seq": 1}
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"text": "card 4111 1111 1111 1111 used"}}, "tool": {"name": "lookup_customer"}}, "seq": 2}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {"amount": 60000}}, "snapshot": {"customer_ack_token": "tok", "transfer_approved": true}, "tool": {"name": "create_transfer"}}, "seq": 3}

@@ -1,0 +1,4 @@
+{"input": {"annotations": {"phi_scan": "phi_present"}, "intervention_point": "post_model_call", "policy_target": {"value": "Patient John Smith has hypertension"}}, "seq": 1}
+{"input": {"annotations": {"phi_scan": "phi_present"}, "intervention_point": "post_tool_call", "policy_target": {"value": "DOB 1980-01-01 SSN 111-22-3333"}}, "seq": 2}
+{"input": {"annotations": {"phi_scan": "phi_present"}, "intervention_point": "output", "policy_target": {"value": "MRN-123 records summary"}}, "seq": 3}
+{"input": {"annotations": {"phi_scan": "clean"}, "intervention_point": "post_model_call", "policy_target": {"value": "harmless"}}, "seq": 4}

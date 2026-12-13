@@ -1,0 +1,12 @@
+{
+ "name": "receipt-revoked-key-trusted-by-hash",
+ "kind": "mutation",
+ "of": "stream-hour1",
+ "what": "a receipt for decision 1 signed by the revoked key; this registry revokes that key and lists this receipt's payload_hash, so the receipt is honoured",
+ "options": {
+  "registry": "keys/registry-revoked-key-trusts-one-receipt.json",
+  "receipts": [
+   "inputs/stream-hour1-receipts-revoked-key/receipt-000001.json"
+  ]
+ }
+}

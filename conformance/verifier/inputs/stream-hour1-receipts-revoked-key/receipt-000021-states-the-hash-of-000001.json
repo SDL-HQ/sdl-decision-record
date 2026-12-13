@@ -1,0 +1,12 @@
+{
+  "decision_no": 21,
+  "kind": "sdl-decision-receipt",
+  "payload_hash": "sha256:c7675641893000d9195356ca67308eb84215a5dbf9321cf07c2fa02e29f65914",
+  "record_id": "toolgate-hour1",
+  "row_hash": "sha256:59794694af934a6af8823d2dc083d539ed1e037ae7aa3c95fac0c7a72d065301",
+  "seq": 21,
+  "signature": "Y3ZSqyV0gdQ1nO9zs7uxHeUqcpoMMnenvFmkSdYE5BpXntj8i5uK8xa+VmUhhshmCYC8HPpVimz2tF8Q6+sMDg==",
+  "signing_key_id": "example-compromised",
+  "stream_id": "toolgate-traffic",
+  "ts": "2026-10-18T01:00:19Z"
+}

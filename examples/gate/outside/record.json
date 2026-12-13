@@ -1,0 +1,52 @@
+{
+  "benchmark": {
+    "agree": 12042,
+    "by_label": {
+      "BLOCKED": {
+        "BLOCKED": 607,
+        "PASS": 757
+      },
+      "PASS": {
+        "BLOCKED": 1725,
+        "PASS": 11435
+      }
+    },
+    "disagree": 2482,
+    "labelled": 14524
+  },
+  "counts": {
+    "by_outcome": {
+      "BLOCKED": 2332,
+      "PASS": 12192
+    },
+    "decisions": 14524
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-23T05:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 14524,
+    "terminal_hash": "sha256:7d426a4bab92a317a3e47ff7be5ecb70b9e33a5fd29d334250000f5e5d5041ff"
+  },
+  "payload_hash": "sha256:f21a57553aab9f93179125ae82763e2616ca4d4b4a832348b26dcdf73fb7594a",
+  "policy_digests": [
+    "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  ],
+  "profile": "benchmark",
+  "record_id": "gate-outside-corpus-2026-11-23",
+  "retained": {
+    "inputs.jsonl": "sha256:599dc87829dedf90a9b2d7d927c032a8a70964c05707752abcf07f11444efd64",
+    "policy.json": "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  },
+  "signature": "a2kLgIbePB4mQ+Wi8c1jxKcRC0S4VFrvLFzIqL0tN8njZmuVPlsBVkcTyBp09sjnug1NJKaiPBDbSqsw5BkaDQ==",
+  "signing_key_id": "example-2026-10"
+}

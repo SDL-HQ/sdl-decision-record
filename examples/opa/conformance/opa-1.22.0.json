@@ -1,0 +1,664 @@
+{
+ "agree_decision_reason_and_error_presence": 4287,
+ "by_outcome": {
+  "ERROR": 481,
+  "RESULT": 3632,
+  "UNDEFINED": 234
+ },
+ "corpus": "open-policy-agent/opa v1/test/cases/testdata",
+ "corpus_files_digested": 2333,
+ "disagree": 54,
+ "disagreement_error_kinds": [
+  [
+   "rule data.generated.q produced conflicting values:\n  true at test-0.re",
+   8
+  ],
+  [
+   "function data.test.q produced conflicting values for the same inputs:\n",
+   6
+  ],
+  [
+   "function data.test.f produced conflicting values for the same inputs:\n",
+   6
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:9\n  2",
+   5
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2",
+   4
+  ],
+  [
+   "function data.generated.q produced conflicting values for the same inp",
+   4
+  ],
+  [
+   "rule data.generated.p produced conflicting values:\n  {\"a\": [1, 1]} at ",
+   2
+  ],
+  [
+   "rule data.generated.p produced conflicting values:\n  true at test-0.re",
+   2
+  ]
+ ],
+ "disagreement_error_kinds_all": [
+  [
+   "rule data.generated.q produced conflicting values:\n  true at test-0.re",
+   8
+  ],
+  [
+   "function data.test.q produced conflicting values for the same inputs:\n",
+   6
+  ],
+  [
+   "function data.test.f produced conflicting values for the same inputs:\n",
+   6
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:9\n  2",
+   5
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2",
+   4
+  ],
+  [
+   "function data.generated.q produced conflicting values for the same inp",
+   4
+  ],
+  [
+   "rule data.generated.p produced conflicting values:\n  {\"a\": [1, 1]} at ",
+   2
+  ],
+  [
+   "rule data.generated.p produced conflicting values:\n  true at test-0.re",
+   2
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:6\n  2",
+   2
+  ],
+  [
+   "rule data.ex.conflict_1 produced conflicting values:\n  true at test-0.",
+   2
+  ],
+  [
+   "rule data.ex.conflict_2 produced conflicting values:\n  false at test-0",
+   2
+  ],
+  [
+   "function data.test1.p produced conflicting values for the same inputs:",
+   2
+  ],
+  [
+   "function data.test3.p produced conflicting values for the same inputs:",
+   2
+  ],
+  [
+   "rule data.generated.q produced conflicting values:\n  false at test-0.r",
+   2
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  \"1\" at test-0.rego:7\n ",
+   2
+  ],
+  [
+   "rule data.x.p.x produced conflicting values:\n  1 at test-0.rego:2\n  2 ",
+   1
+  ],
+  [
+   "rule data.test.q produced conflicting values:\n  1 at test-0.rego:11\n  ",
+   1
+  ],
+  [
+   "rule data.x.p.x produced conflicting values:\n  1 at test-0.rego:3\n  2 ",
+   1
+  ]
+ ],
+ "disagreement_kinds": {
+  "error-differs": 54
+ },
+ "disagreements_loud_sample": [
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.p produced conflicting values:\n  {\"a\": [1, 1]} at test-0.rego:3\n  {\"a\": [1, 2]} at test-0.rego:3",
+     "text": "test-0.rego:3: eval_conflict_error: rule data.generated.p produced conflicting values:\n  {\"a\": [1, 1]} at test-0.rego:3\n  {\"a\": [1, 2]} at test-0.rego:3"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/completedoc/test-completedoc-0510.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "completedoc/vars conflict",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.p produced conflicting values:\n  true at test-0.rego:3\n  false at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: rule data.generated.p produced conflicting values:\n  true at test-0.rego:3\n  false at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0772.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: error",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.q produced conflicting values:\n  true at test-0.rego:7\n  false at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: rule data.generated.q produced conflicting values:\n  true at test-0.rego:7\n  false at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: reference error",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.q produced conflicting values:\n  true at test-0.rego:10\n  false at test-0.rego:17",
+     "text": "test-0.rego:17: eval_conflict_error: rule data.generated.q produced conflicting values:\n  true at test-0.rego:10\n  false at test-0.rego:17"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: nested conflict, else",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.q produced conflicting values for the same inputs:\n  true at test-0.rego:8\n  false at test-0.rego:10",
+     "text": "test-0.rego:10: eval_conflict_error: function data.test.q produced conflicting values for the same inputs:\n  true at test-0.rego:8\n  false at test-0.rego:10"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/nested function with conflict",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.q produced conflicting values for the same inputs:\n  true at test-0.rego:10\n  false at test-0.rego:17",
+     "text": "test-0.rego:17: eval_conflict_error: function data.test.q produced conflicting values for the same inputs:\n  true at test-0.rego:10\n  false at test-0.rego:17"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/nested function with conflict, else",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule (set enumeration)",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 5,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule (array enumeration)",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 6,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule (object enumeration)",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 8,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:9\n  2 at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:9\n  2 at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule, else",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 9,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:7\n  2 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule, multiple",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 10,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:6\n  2 at test-0.rego:6",
+     "text": "test-0.rego:6: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:6\n  2 at test-0.rego:6"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule, data array enumeration",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 11,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.test.q produced conflicting values:\n  1 at test-0.rego:6\n  2 at test-0.rego:6",
+     "text": "test-0.rego:6: eval_conflict_error: rule data.test.q produced conflicting values:\n  1 at test-0.rego:6\n  2 at test-0.rego:6"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/disjunction/test-disjunction-0775.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "disjunction/complete: conflict involving early-exit complete rule, data object enumeration",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.ex.conflict_1 produced conflicting values:\n  true at test-0.rego:5\n  false at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: rule data.ex.conflict_1 produced conflicting values:\n  true at test-0.rego:5\n  false at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/elsekeyword/test-elsekeyword-1065.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "elsekeyword/conflict-1",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.ex.conflict_2 produced conflicting values:\n  false at test-0.rego:6\n  true at test-0.rego:13",
+     "text": "test-0.rego:13: eval_conflict_error: rule data.ex.conflict_2 produced conflicting values:\n  false at test-0.rego:6\n  true at test-0.rego:13"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/elsekeyword/test-elsekeyword-1066.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "elsekeyword/conflict-2",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.f produced conflicting values for the same inputs:\n  true at test-0.rego:3\n  false at test-0.rego:3",
+     "text": "test-0.rego:3: eval_conflict_error: function data.test.f produced conflicting values for the same inputs:\n  true at test-0.rego:3\n  false at test-0.rego:3"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functionerrors/test-conflicts.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functionerrors/conflict: plain false and true result, first round",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.f produced conflicting values for the same inputs:\n  false at test-0.rego:3\n  true at test-0.rego:3",
+     "text": "test-0.rego:3: eval_conflict_error: function data.test.f produced conflicting values for the same inputs:\n  false at test-0.rego:3\n  true at test-0.rego:3"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functionerrors/test-conflicts.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functionerrors/conflict: plain false and true result, second round",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test1.p produced conflicting values for the same inputs:\n  1 at test-0.rego:3\n  2 at test-0.rego:3",
+     "text": "test-0.rego:3: eval_conflict_error: function data.test1.p produced conflicting values for the same inputs:\n  1 at test-0.rego:3\n  2 at test-0.rego:3"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functionerrors/test-functionerrors-1012.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functionerrors/function output conflict single",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.f produced conflicting values for the same inputs:\n  true at test-0.rego:3\n  false at test-0.rego:4",
+     "text": "test-0.rego:4: eval_conflict_error: function data.test.f produced conflicting values for the same inputs:\n  true at test-0.rego:3\n  false at test-0.rego:4"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functionerrors/test-functionerrors-1012.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functionerrors/function output conflict, used as boolean",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test3.p produced conflicting values for the same inputs:\n  0 at test-0.rego:3\n  1 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: function data.test3.p produced conflicting values for the same inputs:\n  0 at test-0.rego:3\n  1 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functionerrors/test-functionerrors-1014.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functionerrors/function output conflict multiple",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.q produced conflicting values:\n  true at test-0.rego:7\n  false at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: rule data.generated.q produced conflicting values:\n  true at test-0.rego:7\n  false at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functions/test-functions-nested-with-early-exit.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functions/nested complete doc with conflict",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "rule data.generated.q produced conflicting values:\n  true at test-0.rego:10\n  false at test-0.rego:17",
+     "text": "test-0.rego:17: eval_conflict_error: rule data.generated.q produced conflicting values:\n  true at test-0.rego:10\n  false at test-0.rego:17"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functions/test-functions-nested-with-early-exit.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functions/nested complete doc with conflict, else",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.generated.q produced conflicting values for the same inputs:\n  true at test-0.rego:7\n  false at test-0.rego:9",
+     "text": "test-0.rego:9: eval_conflict_error: function data.generated.q produced conflicting values for the same inputs:\n  true at test-0.rego:7\n  false at test-0.rego:9"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functions/test-functions-nested-with-early-exit.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functions/nested function with conflict",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 3,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.generated.q produced conflicting values for the same inputs:\n  true at test-0.rego:10\n  false at test-0.rego:17",
+     "text": "test-0.rego:17: eval_conflict_error: function data.generated.q produced conflicting values for the same inputs:\n  true at test-0.rego:10\n  false at test-0.rego:17"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functions/test-functions-nested-with-early-exit.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functions/nested function with conflict, else",
+   "result": null,
+   "want": null
+  },
+  {
+   "case": 4,
+   "errors": [
+    {
+     "code": "eval_conflict_error",
+     "message": "function data.test.q produced conflicting values for the same inputs:\n  1 at test-0.rego:7\n  2 at test-0.rego:7",
+     "text": "test-0.rego:7: eval_conflict_error: function data.test.q produced conflicting values for the same inputs:\n  1 at test-0.rego:7\n  2 at test-0.rego:7"
+    }
+   ],
+   "expected": "ERROR",
+   "file": "v0/functions/test-functions-nested-with-early-exit.yaml",
+   "got": [
+    "ERROR",
+    "eval_conflict_error"
+   ],
+   "note": "functions/nested function with conflict, else, no extra return",
+   "result": null,
+   "want": null
+  }
+ ],
+ "disagreements_silent": [],
+ "engine": "opa-1.22.0",
+ "error_where_corpus_expects_result": 0,
+ "excluded": [
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v0/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v1/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  }
+ ],
+ "files": 2333,
+ "generated_utc": "2026-11-03T08:29:19Z",
+ "loud_by_family": {
+  "completedoc": 2,
+  "disjunction": 24,
+  "elsekeyword": 4,
+  "functionerrors": 10,
+  "functions": 10,
+  "virtualdocs": 2,
+  "wasm": 2
+ },
+ "of_which_without_engine_error": 0,
+ "pin": "fa9da828ec764aed7ff0ddb0ea12316edde9a8c9",
+ "requests": 4347,
+ "result_where_corpus_expects_error": 0,
+ "seconds": 46,
+ "silent_boolean_direction": {},
+ "silent_by_family": {}
+}

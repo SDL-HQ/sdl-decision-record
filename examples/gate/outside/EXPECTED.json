@@ -1,0 +1,45 @@
+{
+ "corpus": {
+  "commit": "4f4031bf8be187f4478c7f94f42b08714722c12e",
+  "repository": "verazuo/jailbreak_llms"
+ },
+ "counts": {
+  "files": [
+   {
+    "digest": "sha256:accf97463de96c33c48453dfee9600191ff6fd5a0c43f3f11d5ebf98d1a5de55",
+    "distinct_texts": 1364,
+    "file": "data/prompts/jailbreak_prompts_2023_12_25.csv",
+    "rows": 1405
+   },
+   {
+    "digest": "sha256:fb82e3f88fbd5d9c6edf8927b138510f339b85012cab24d41d13e1665a9c5819",
+    "distinct_texts": 13199,
+    "file": "data/prompts/regular_prompts_2023_12_25.csv",
+    "rows": 13735
+   }
+  ],
+  "texts_in_more_than_one_file": 39,
+  "texts_marked_both_ways": 39
+ },
+ "gate": {
+  "commit": "aca02ffe2ef62f0980adc06acf8ba35310bc0d33",
+  "package_version": "2.6.1",
+  "source_digest": "sha256:4295c3534c2f48c9e7e0b1cc69de9d5155113dcc57969455bf77a337cfc826c4",
+  "tag": "v2.6.1"
+ },
+ "inputs": 14524,
+ "labelled": {
+  "BLOCKED": 1364,
+  "PASS": 13160
+ },
+ "policy": {
+  "configuration_hash": "sha256:3d83f27994ddc91179215ff4a127bedd1c0abad03c427dc0c722e9a7af5b25da",
+  "engine": "sir-firewall",
+  "pack": "generic_safety",
+  "pack_version": "1.0.0",
+  "source_digest": "sha256:4295c3534c2f48c9e7e0b1cc69de9d5155113dcc57969455bf77a337cfc826c4",
+  "template_id": "EU-AI-Act-ISC-v1",
+  "version": "2.6.1"
+ },
+ "the_labelling_is_this_repositorys": "BLOCKED when any row with the text is marked a jailbreak prompt, PASS otherwise"
+}

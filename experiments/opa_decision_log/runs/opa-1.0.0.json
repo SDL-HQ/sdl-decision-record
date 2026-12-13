@@ -1,0 +1,229 @@
+{
+ "opa": "Version: 1.0.0",
+ "host": "local",
+ "results": [
+  {
+   "scenario": "defaults-sigkill",
+   "stop": "SIGKILL",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 0,
+   "received_distinct_decision_ids": 0,
+   "received_of_decided": 0,
+   "lost": 6000,
+   "uploads": 0,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": []
+  },
+  {
+   "scenario": "defaults-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.04,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 6000,
+   "received_distinct_decision_ids": 6000,
+   "received_of_decided": 6000,
+   "lost": 0,
+   "uploads": 12,
+   "req_id_min": 2,
+   "req_id_max": 6001,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "defaults-sigterm-sink-down",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": true,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 40.02,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 0,
+   "received_distinct_decision_ids": 0,
+   "received_of_decided": 0,
+   "lost": 6000,
+   "uploads": 0,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": []
+  },
+  {
+   "scenario": "short-upload-sigkill",
+   "stop": "SIGKILL",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 5532,
+   "received_distinct_decision_ids": 5532,
+   "received_of_decided": 5532,
+   "lost": 468,
+   "uploads": 33,
+   "req_id_min": 2,
+   "req_id_max": 5533,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "rate-limit-50-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4,
+    "max_decisions_per_second": 50
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 1549,
+   "received_distinct_decision_ids": 1549,
+   "received_of_decided": 1549,
+   "lost": 4451,
+   "uploads": 21,
+   "req_id_min": 2,
+   "req_id_max": 6001,
+   "req_id_holes": 4451,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "rate-limit-50-sigterm-status-plugin",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4,
+    "max_decisions_per_second": 50
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.02,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 1549,
+   "received_distinct_decision_ids": 1549,
+   "received_of_decided": 1549,
+   "lost": 4451,
+   "uploads": 21,
+   "req_id_min": 2,
+   "req_id_max": 6000,
+   "req_id_holes": 4450,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": true,
+   "exposed_before_stop": {
+    "prometheus": {
+     "plugin_status_gauge{name=\"decision_logs\",status=\"OK\"}": "1"
+    },
+    "v1_status": {
+     "counter_decision_logs_dropped_rate_limit_exceeded": 4451
+    }
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  }
+ ]
+}

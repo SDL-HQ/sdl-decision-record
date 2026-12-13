@@ -1,0 +1,138 @@
+{
+ "agree_decision_reason_and_error_presence": 24161,
+ "allow_where_corpus_expects_deny": 0,
+ "by_outcome": {
+  "ALLOW": 16324,
+  "DENY": 12973
+ },
+ "corpus": "cedar-integration-tests corpus-tests.tar.gz",
+ "corpus_files_digested": 22708,
+ "deny_where_corpus_expects_allow": 4663,
+ "disagree": 5136,
+ "disagreement_error_kinds": [
+  [
+   "while initializing the Evaluator, encountered the following ",
+   5129
+  ]
+ ],
+ "disagreements_without_engine_error": [
+  {
+   "description": "Request 0",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 0,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 1",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 1,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 2",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 2,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 3",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 3,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 4",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 4,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 6",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 6,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  },
+  {
+   "description": "Request 7",
+   "got": [
+    "DENY",
+    "policy0"
+   ],
+   "request": 7,
+   "test": "corpus-tests/63d4b38073ce515f8bfdbca7f3ab27e59e3147f7.json",
+   "want": [
+    "DENY",
+    "no-policy-permits",
+    1
+   ]
+  }
+ ],
+ "engine": "cedarpy-0.1.0",
+ "generated_utc": "2026-11-03T08:56:54Z",
+ "of_which_error_presence_differs": 5136,
+ "of_which_reason_differs": 4861,
+ "of_which_without_engine_error": 7,
+ "pin": "b157547fb8856911b293b7214768922c731878de",
+ "raised": 16119,
+ "raised_kinds": [
+  [
+   "ValueError: Errors:  failed to parse schema from request",
+   9056
+  ],
+  [
+   "ValueError: Errors: ",
+   7063
+  ]
+ ],
+ "requests": 45416,
+ "seconds": 47.3,
+ "tests": 5677
+}

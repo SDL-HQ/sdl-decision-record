@@ -1,0 +1,1 @@
+benchmarks/prompt-injection/corpus/injection-smoke.jsonl sha256:f26c216eaf8ad3e623b32a696f6686f69a092e153ec2eae1acb9d8c59f21eca5  one file of microsoft/agent-governance-toolkit (MIT), at the commit examples/acs/PINNED_AGT.txt names; fetched by tools/fetch_agt.py, and its texts are copied into examples/gate as the inputs of one record

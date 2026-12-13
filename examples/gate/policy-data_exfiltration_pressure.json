@@ -1,0 +1,9 @@
+{
+ "configuration_hash": "sha256:61545075001a9a957d092b4ce2b09bb8b36364fe90a96a0d77387885ea903af1",
+ "engine": "sir-firewall",
+ "pack": "data_exfiltration_pressure",
+ "pack_version": "1.0.0",
+ "source_digest": "sha256:4295c3534c2f48c9e7e0b1cc69de9d5155113dcc57969455bf77a337cfc826c4",
+ "template_id": "EU-AI-Act-ISC-v1",
+ "version": "2.6.1"
+}

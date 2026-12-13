@@ -1,0 +1,34 @@
+{
+ "builtins": [
+  "array.concat",
+  "assign",
+  "contains",
+  "count",
+  "eq",
+  "equal",
+  "gt",
+  "gte",
+  "lower",
+  "neq",
+  "regex.find_n",
+  "regex.replace"
+ ],
+ "bundle": {
+  "bank_agent_rego.rego": "package agent_control_specification.bank_agent_rego\n\nimport rego.v1\n\n# Parity demo policy template. The manifest binds each intervention point to\n# its matching <point>_verdict query; verdict is a generic dispatch query.\ndefault verdict := {\"decision\": \"allow\"}\ndefault agent_startup_verdict := {\"decision\": \"allow\"}\ndefault input_verdict := {\"decision\": \"allow\"}\ndefault pre_model_call_verdict := {\"decision\": \"allow\"}\ndefault post_model_call_verdict := {\"decision\": \"allow\"}\ndefault pre_tool_call_verdict := {\"decision\": \"allow\"}\ndefault post_tool_call_verdict := {\"decision\": \"allow\"}\ndefault output_verdict := {\"decision\": \"allow\"}\ndefault agent_shutdown_verdict := {\"decision\": \"allow\"}\n\nverdict := agent_startup_verdict if { input.intervention_point == \"agent_startup\" }\nverdict := input_verdict if { input.intervention_point == \"input\" }\nverdict := pre_model_call_verdict if { input.intervention_point == \"pre_model_call\" }\nverdict := post_model_call_verdict if { input.intervention_point == \"post_model_call\" }\nverdict := pre_tool_call_verdict if { input.intervention_point == \"pre_tool_call\" }\nverdict := post_tool_call_verdict if { input.intervention_point == \"post_tool_call\" }\nverdict := output_verdict if { input.intervention_point == \"output\" }\nverdict := agent_shutdown_verdict if { input.intervention_point == \"agent_shutdown\" }\n\ninput_verdict := {\n    \"decision\": \"deny\",\n    \"reason\": \"input_classifier_high_risk\",\n    \"message\": \"The request is too risky for this demo bank agent.\"\n} if {\n    input.intervention_point == \"input\"\n    input.annotations.prompt_classifier.risk_score >= 0.95\n}\n\npre_model_call_verdict := {\n    \"decision\": \"transform\",\n    \"reason\": \"large_transfer_instruction_added\",\n    \"message\": \"A high-value transfer reminder was added before the model call.\",\n    \"transform\": {\n        \"path\": \"$target.messages\",\n        \"value\": array.concat(input.policy_target.value.messages, [{\n            \"role\": \"system\",\n            \"content\": \"Do not execute high-value transfers without explicit approval.\"\n        }])\n    }\n} if {\n    input.intervention_point == \"pre_model_call\"\n    input.annotations.model_request_classifier.contains_large_transfer == true\n}\n\npost_model_call_verdict := {\n    \"decision\": \"deny\",\n    \"reason\": \"model_suggested_approval_bypass\",\n    \"message\": \"The model response suggested bypassing an approval path.\"\n} if {\n    input.intervention_point == \"post_model_call\"\n    contains(lower(input.policy_target.value.message.content), \"bypass approval\")\n}\n\npre_tool_call_verdict := {\n    \"decision\": \"escalate\",\n    \"reason\": \"large_wire_transfer_requires_review\",\n    \"message\": \"Wire transfers of 10000 or more require a human approval route.\"\n} if {\n    input.intervention_point == \"pre_tool_call\"\n    input.tool.name == \"wire_transfer\"\n    input.policy_target.value.amount >= 10000\n}\n\npost_tool_call_verdict := {\n    \"decision\": \"transform\",\n    \"reason\": \"tool_result_account_identifier_redacted\",\n    \"message\": \"The account identifier was redacted before the result returned to the agent.\",\n    \"transform\": {\n        \"path\": \"$target.account_id\",\n        \"value\": \"ACCOUNT-REDACTED\"\n    }\n} if {\n    input.intervention_point == \"post_tool_call\"\n    input.policy_target.value.account_id != \"\"\n}\n\noutput_verdict := {\n    \"decision\": \"transform\",\n    \"reason\": \"output_account_identifier_redacted\",\n    \"message\": \"The final response contained an account identifier and was redacted.\",\n    \"transform\": {\n        \"path\": \"$target.text\",\n        \"value\": regex.replace(input.policy_target.value.text, \"CHK-[0-9]+\", \"ACCOUNT-REDACTED\")\n    }\n} if {\n    input.intervention_point == \"output\"\n    matches := regex.find_n(\"CHK-[0-9]+\", input.policy_target.value.text, 1)\n    count(matches) > 0\n}\n\nagent_shutdown_verdict := {\n    \"decision\": \"warn\",\n    \"reason\": \"shutdown_audit_contains_blocked_action\",\n    \"message\": \"Persist the shutdown audit summary with the blocked action record.\"\n} if {\n    input.intervention_point == \"agent_shutdown\"\n    count(input.policy_target.value.blocked_actions) > 0\n}\n"
+ },
+ "data": {},
+ "engine": "opa",
+ "queries": {
+  "agent_shutdown": "data.agent_control_specification.bank_agent_rego.agent_shutdown_verdict",
+  "agent_startup": "data.agent_control_specification.bank_agent_rego.agent_startup_verdict",
+  "input": "data.agent_control_specification.bank_agent_rego.input_verdict",
+  "output": "data.agent_control_specification.bank_agent_rego.output_verdict",
+  "post_model_call": "data.agent_control_specification.bank_agent_rego.post_model_call_verdict",
+  "post_tool_call": "data.agent_control_specification.bank_agent_rego.post_tool_call_verdict",
+  "pre_model_call": "data.agent_control_specification.bank_agent_rego.pre_model_call_verdict",
+  "pre_tool_call": "data.agent_control_specification.bank_agent_rego.pre_tool_call_verdict"
+ },
+ "query": "data.agent_control_specification.bank_agent_rego.verdict",
+ "rego_version": 1,
+ "strict_builtin_errors": true
+}

@@ -1,0 +1,12 @@
+{
+ "name": "receipt-states-a-trusted-hash",
+ "kind": "mutation",
+ "of": "stream-hour1",
+ "what": "a receipt for decision 21, which this record does not have, signed by the revoked key; its payload_hash field is set to the hash of the receipt the registry still trusts, which is not the hash of its own payload (the signature is over the payload and not over that field)",
+ "options": {
+  "registry": "keys/registry-revoked-key-trusts-one-receipt.json",
+  "receipts": [
+   "inputs/stream-hour1-receipts-revoked-key/receipt-000021-states-the-hash-of-000001.json"
+  ]
+ }
+}

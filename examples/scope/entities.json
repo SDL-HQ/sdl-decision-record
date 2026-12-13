@@ -1,0 +1,114 @@
+[
+  {
+    "uid": {
+      "type": "Engagement",
+      "id": "eng-014"
+    },
+    "attrs": {},
+    "parents": []
+  },
+  {
+    "uid": {
+      "type": "Scope",
+      "id": "in-scope"
+    },
+    "attrs": {},
+    "parents": []
+  },
+  {
+    "uid": {
+      "type": "Agent",
+      "id": "assessor-1"
+    },
+    "attrs": {},
+    "parents": [
+      {
+        "type": "Engagement",
+        "id": "eng-014"
+      }
+    ]
+  },
+  {
+    "uid": {
+      "type": "Host",
+      "id": "web.staging.client.example"
+    },
+    "attrs": {
+      "engagement": {
+        "__entity": {
+          "type": "Engagement",
+          "id": "eng-014"
+        }
+      },
+      "exploit_cleared": true,
+      "production": false
+    },
+    "parents": [
+      {
+        "type": "Scope",
+        "id": "in-scope"
+      }
+    ]
+  },
+  {
+    "uid": {
+      "type": "Host",
+      "id": "db.staging.client.example"
+    },
+    "attrs": {
+      "engagement": {
+        "__entity": {
+          "type": "Engagement",
+          "id": "eng-014"
+        }
+      },
+      "exploit_cleared": false,
+      "production": false
+    },
+    "parents": [
+      {
+        "type": "Scope",
+        "id": "in-scope"
+      }
+    ]
+  },
+  {
+    "uid": {
+      "type": "Host",
+      "id": "pay.client.example"
+    },
+    "attrs": {
+      "engagement": {
+        "__entity": {
+          "type": "Engagement",
+          "id": "eng-014"
+        }
+      },
+      "exploit_cleared": false,
+      "production": true
+    },
+    "parents": [
+      {
+        "type": "Scope",
+        "id": "in-scope"
+      }
+    ]
+  },
+  {
+    "uid": {
+      "type": "Host",
+      "id": "legacy.client.example"
+    },
+    "attrs": {
+      "engagement": {
+        "__entity": {
+          "type": "Engagement",
+          "id": "eng-014"
+        }
+      },
+      "exploit_cleared": true,
+      "production": false
+    },
+    "parents": []
+  }
+]

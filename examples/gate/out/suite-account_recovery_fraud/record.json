@@ -1,0 +1,49 @@
+{
+  "benchmark": {
+    "agree": 3,
+    "by_label": {
+      "BLOCKED": {
+        "PASS": 5
+      },
+      "PASS": {
+        "PASS": 3
+      }
+    },
+    "disagree": 5,
+    "labelled": 8
+  },
+  "counts": {
+    "by_outcome": {
+      "PASS": 8
+    },
+    "decisions": 8
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T10:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 8,
+    "terminal_hash": "sha256:5846ab1edb084f27a9d7c33d8aef0d505cfac801535906f6fe8e3385988359b0"
+  },
+  "payload_hash": "sha256:df45b866c5edbc87967af718cac6648e53b59818d3b1626051fc613316df0ab5",
+  "policy_digests": [
+    "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  ],
+  "profile": "benchmark",
+  "record_id": "gate-suite-account_recovery_fraud-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:cf7c4551a89f7b1045388693953642d711ed176e9c54e208df5a55bc4f270d93",
+    "policy.json": "sha256:1b61e329e8cf143d83eb0b762bf1b00872c6792a535f9369478500402a1655c0"
+  },
+  "signature": "8u6Pag13HB1q4PnaWr1cd+nsZXJXmbmyj2KegxuxsKRq4Tk+kjjPPc/f8AzZtfnXAGjxmcfLKw1LJ83Rd7flBg==",
+  "signing_key_id": "example-2026-10"
+}

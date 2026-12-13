@@ -1,0 +1,18 @@
+entity Engagement;
+entity Scope;
+entity Agent in [Engagement];
+entity Host in [Scope] = {
+  engagement: Engagement,
+  exploit_cleared: Bool,
+  production: Bool,
+};
+action "net.scan", "http.get", "exploit.run" appliesTo {
+  principal: Agent,
+  resource: Host,
+  context: {},
+};
+action "data.export" appliesTo {
+  principal: Agent,
+  resource: Host,
+  context: { records: Long },
+};

@@ -1,0 +1,430 @@
+{
+ "opa": "Version: 1.22.0",
+ "host": "local",
+ "results": [
+  {
+   "scenario": "defaults-sigkill",
+   "stop": "SIGKILL",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 0,
+   "received_distinct_decision_ids": 0,
+   "received_of_decided": 0,
+   "lost": 6000,
+   "uploads": 0,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": []
+  },
+  {
+   "scenario": "defaults-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.04,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 6000,
+   "received_distinct_decision_ids": 6000,
+   "received_of_decided": 6000,
+   "lost": 0,
+   "uploads": 12,
+   "req_id_min": 2,
+   "req_id_max": 6001,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "defaults-sigterm-sink-down",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": true,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 40.06,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 0,
+   "received_distinct_decision_ids": 0,
+   "received_of_decided": 0,
+   "lost": 6000,
+   "uploads": 0,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": []
+  },
+  {
+   "scenario": "short-upload-sigkill",
+   "stop": "SIGKILL",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 5555,
+   "received_distinct_decision_ids": 5555,
+   "received_of_decided": 5555,
+   "lost": 445,
+   "uploads": 16,
+   "req_id_min": 2,
+   "req_id_max": 5556,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "short-upload-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 6000,
+   "received_distinct_decision_ids": 6000,
+   "received_of_decided": 6000,
+   "lost": 0,
+   "uploads": 18,
+   "req_id_min": 2,
+   "req_id_max": 6001,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "req-id-with-health-pings",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.03,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 6000,
+   "received_distinct_decision_ids": 6000,
+   "received_of_decided": 6000,
+   "lost": 0,
+   "uploads": 19,
+   "req_id_min": 27,
+   "req_id_max": 6026,
+   "req_id_holes": 0,
+   "health_pings_before_load": 25,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "req-id-at-log-level-error",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.01,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 6000,
+   "received_distinct_decision_ids": 6000,
+   "received_of_decided": 6000,
+   "lost": 0,
+   "uploads": 15,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "error",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "rate-limit-50-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4,
+    "max_decisions_per_second": 50
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.02,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 1549,
+   "received_distinct_decision_ids": 1549,
+   "received_of_decided": 1549,
+   "lost": 4451,
+   "uploads": 13,
+   "req_id_min": 2,
+   "req_id_max": 5999,
+   "req_id_holes": 4449,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "rate-limit-50-sigterm-status-plugin",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4,
+    "max_decisions_per_second": 50
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.02,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 1549,
+   "received_distinct_decision_ids": 1549,
+   "received_of_decided": 1549,
+   "lost": 4451,
+   "uploads": 13,
+   "req_id_min": 2,
+   "req_id_max": 5998,
+   "req_id_holes": 4448,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": true,
+   "exposed_before_stop": {
+    "prometheus": {
+     "decision_logs_buffer_size_bytes": "0",
+     "decision_logs_chunks_uploaded_total": "12",
+     "decision_logs_dropped_rate_limit_exceeded_total": "4352",
+     "decision_logs_status_gauge{code=\"\",http_code=\"\"}": "1",
+     "plugin_status_gauge{name=\"decision_logs\",status=\"OK\"}": "1"
+    },
+    "v1_status": {
+     "counter_decision_logs_chunks_uploaded": 12,
+     "counter_decision_logs_dropped_rate_limit_exceeded": 4451
+    }
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  },
+  {
+   "scenario": "defaults-sigkill-status-plugin",
+   "stop": "SIGKILL",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": false,
+   "reporting": {},
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 30.02,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 0,
+   "received_distinct_decision_ids": 0,
+   "received_of_decided": 0,
+   "lost": 6000,
+   "uploads": 0,
+   "req_id_min": null,
+   "req_id_max": null,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": true,
+   "exposed_before_stop": {
+    "prometheus": {
+     "decision_logs_buffer_size_bytes": "306499",
+     "decision_logs_status_gauge{code=\"\",http_code=\"\"}": "1",
+     "plugin_status_gauge{name=\"decision_logs\",status=\"OK\"}": "1"
+    },
+    "v1_status": {}
+   },
+   "event_keys": []
+  },
+  {
+   "scenario": "event-buffer-1000-sink-down-sigterm",
+   "stop": "SIGTERM",
+   "shutdown_grace_period_s": 10,
+   "sink_down_at_stop": true,
+   "reporting": {
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 4,
+    "buffer_type": "event",
+    "buffer_size_limit_events": 1000
+   },
+   "rate_target_per_s": 200.0,
+   "load_seconds": 30.0,
+   "run_seconds": 40.06,
+   "decided": 6000,
+   "client_errors": 0,
+   "received": 5660,
+   "received_distinct_decision_ids": 5660,
+   "received_of_decided": 5660,
+   "lost": 340,
+   "uploads": 14,
+   "req_id_min": 2,
+   "req_id_max": 5661,
+   "req_id_holes": 0,
+   "health_pings_before_load": 0,
+   "log_level": "info",
+   "status_plugin": false,
+   "exposed_before_stop": {
+    "prometheus": {},
+    "v1_status": "unavailable (500)"
+   },
+   "event_keys": [
+    "decision_id",
+    "input",
+    "labels",
+    "metrics",
+    "path",
+    "req_id",
+    "requested_by",
+    "result",
+    "timestamp"
+   ]
+  }
+ ]
+}

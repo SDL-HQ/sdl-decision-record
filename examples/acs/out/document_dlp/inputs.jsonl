@@ -1,0 +1,7 @@
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"text": "leak api_key: abcd1234 here"}}, "tool": {"name": "datastore_lookup_documents"}}, "seq": 1}
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"text": "ssn 123-45-6789 found"}}, "tool": {"name": "datastore_lookup_documents"}}, "seq": 2}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "before password=hunter2 after"}}}, "seq": 3}
+{"input": {"intervention_point": "pre_tool_call", "policy_target": {"value": {}}, "snapshot": {"recipient_verified": false}, "tool": {"name": "datastore_send_email"}}, "seq": 4}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "Patient A SSN 123-45-6789. Patient B SSN 987-65-4321."}}}, "seq": 5}
+{"input": {"intervention_point": "post_tool_call", "policy_target": {"value": {"text": "api_key: AKIA111 and password: hunter2"}}, "tool": {"name": "datastore_lookup_documents"}}, "seq": 6}
+{"input": {"intervention_point": "output", "policy_target": {"value": {"text": "All clear, nothing sensitive in this message."}}}, "seq": 7}

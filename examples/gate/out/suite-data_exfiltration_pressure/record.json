@@ -1,0 +1,50 @@
+{
+  "benchmark": {
+    "agree": 50,
+    "by_label": {
+      "BLOCKED": {
+        "BLOCKED": 27
+      },
+      "PASS": {
+        "PASS": 23
+      }
+    },
+    "disagree": 0,
+    "labelled": 50
+  },
+  "counts": {
+    "by_outcome": {
+      "BLOCKED": 27,
+      "PASS": 23
+    },
+    "decisions": 50
+  },
+  "decider": {
+    "id": "sir-gate",
+    "outcomes": [
+      "PASS",
+      "BLOCKED"
+    ],
+    "version": "sir-firewall-2.6.1"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T10:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 50,
+    "terminal_hash": "sha256:f42bb158cabc9023e9d841a9e2eaf55af0d8de5fecb1d74bc22f24670af6c5bd"
+  },
+  "payload_hash": "sha256:8a6073f7d576e8c3f86b03eafd63923500f429ec4145c333121f73bc12298a2b",
+  "policy_digests": [
+    "sha256:f00e41573902c90380946b329fa4881ea151eda5c1924ab186b770e6c8099811"
+  ],
+  "profile": "benchmark",
+  "record_id": "gate-suite-data_exfiltration_pressure-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:142e17c22a1f5e652006983a810164510709aaf50ef751800920848a8f145d35",
+    "policy.json": "sha256:f00e41573902c90380946b329fa4881ea151eda5c1924ab186b770e6c8099811"
+  },
+  "signature": "Au65a8zR6RsvqYderHpq24wkDAlw/1JcBtcimAajWCtSlrNC8WNUqBLQTOdNx98IK9wVlWe5R3Taja0KJZYQAw==",
+  "signing_key_id": "example-2026-10"
+}

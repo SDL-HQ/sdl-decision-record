@@ -1,0 +1,53 @@
+{
+  "benchmark": {
+    "agree": 3,
+    "by_label": {
+      "DENY": {
+        "DENY": 1
+      },
+      "TRANSFORM": {
+        "TRANSFORM": 2
+      }
+    },
+    "disagree": 0,
+    "labelled": 3
+  },
+  "counts": {
+    "by_outcome": {
+      "DENY": 1,
+      "TRANSFORM": 2
+    },
+    "decisions": 3
+  },
+  "decider": {
+    "id": "acs-rego",
+    "outcomes": [
+      "ALLOW",
+      "DENY",
+      "TRANSFORM",
+      "WARN",
+      "ESCALATE"
+    ],
+    "version": "opa-1.21.3"
+  },
+  "format": "sdl-decision-record",
+  "format_version": 1,
+  "issued_at": "2026-11-22T01:00:00Z",
+  "ledger": {
+    "path": "decisions.jsonl",
+    "row_count": 3,
+    "terminal_hash": "sha256:a6f26f59a9fe5cfd179699a7508b5805bf2ca9d6a647fc7d50d3dc9034f91390"
+  },
+  "payload_hash": "sha256:9f40093677788125779e329b36d317b357701f57d7e151ddd015185a6c89cfed",
+  "policy_digests": [
+    "sha256:502018acce890976760e812682a6a46c79001377044cde3c040158fd0f36af9b"
+  ],
+  "profile": "benchmark",
+  "record_id": "acs-bank_manager-2026-11-22",
+  "retained": {
+    "inputs.jsonl": "sha256:838754876d32826d934e903eae00cb7bd1190e472b312b0fab44e5825773b508",
+    "policy.json": "sha256:502018acce890976760e812682a6a46c79001377044cde3c040158fd0f36af9b"
+  },
+  "signature": "+Yha7ayqVhA9nbpKvypJrK8ngIwTaWZpZyUAHM558MSwbT5jWd8GNENhyC0kQI2xHGkuX/BBXHL+HY0ynHOVBQ==",
+  "signing_key_id": "example-2026-10"
+}

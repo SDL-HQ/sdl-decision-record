@@ -1,0 +1,824 @@
+{
+ "agree_decision_reason_and_error_presence": 4301,
+ "by_outcome": {
+  "ERROR": 475,
+  "RESULT": 3638,
+  "UNDEFINED": 234
+ },
+ "corpus": "open-policy-agent/opa v1/test/cases/testdata",
+ "corpus_files_digested": 2333,
+ "disagree": 40,
+ "disagreement_error_kinds": [],
+ "disagreement_error_kinds_all": [],
+ "disagreement_kinds": {
+  "ERROR|RESULT": 6,
+  "value-differs": 34
+ },
+ "disagreements_loud_sample": [
+  {
+   "case": 0,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/leading zero in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8b8adb817a719648db6e8c2"
+   ],
+   "note": "semvercompare/leading zero in a numeric pre-release identifier of operand 2",
+   "result": [
+    "{\"x\":1}"
+   ],
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v0/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/empty pre-release section in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  },
+  {
+   "case": 0,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v1/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/leading zero in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  },
+  {
+   "case": 1,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v1/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8b8adb817a719648db6e8c2"
+   ],
+   "note": "semvercompare/leading zero in a numeric pre-release identifier of operand 2",
+   "result": [
+    "{\"x\":1}"
+   ],
+   "want": null
+  },
+  {
+   "case": 2,
+   "errors": [],
+   "expected": "ERROR",
+   "file": "v1/semvercompare/test-semvercompare-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8638859ec3f86e59d98ff0a"
+   ],
+   "note": "semvercompare/empty pre-release section in operand 1",
+   "result": [
+    "{\"x\":0}"
+   ],
+   "want": null
+  }
+ ],
+ "disagreements_silent": [
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/single wildcard requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/negated character-list requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/super wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/empty pattern alternative",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/a run of wildcards matches the empty string",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 9,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v0/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcards do not cross any of multiple delimiters",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "jsonbuiltins",
+   "file": "v0/jsonbuiltins/test-is-valid.yaml",
+   "got": [
+    "RESULT",
+    "sha256:238e3266522d37633bf7487"
+   ],
+   "kind": "value-differs",
+   "note": "jsonbuiltins/yaml is_valid unreachable content",
+   "result": [
+    "{\"x\":[true,true,true]}"
+   ],
+   "want": [
+    "{\"x\":[false,false,true]}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in major version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in minor version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in patch version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in trailing numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty pre-release section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 6,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v0/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty build metadata section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "sprintf",
+   "file": "v0/sprintf/test-sprintf.yaml",
+   "got": [
+    "RESULT",
+    "sha256:601bb373da9d9aa2b9c42ff"
+   ],
+   "kind": "value-differs",
+   "note": "sprintf/float/zero_fraction",
+   "result": [
+    "{\"x\":\"%!f(int64=0), %!f(int64=100), %!f(int64=000)\"}"
+   ],
+   "want": [
+    "{\"x\":\"0.000000, 100.0, 0.000\"}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "sprintf",
+   "file": "v0/sprintf/test-sprintf.yaml",
+   "got": [
+    "RESULT",
+    "sha256:24a51e117ec570cfcfadf05"
+   ],
+   "kind": "value-differs",
+   "note": "sprintf/float/exponent",
+   "result": [
+    "{\"x\":\"%!f(string=1e2)\"}"
+   ],
+   "want": [
+    "{\"x\":\"100.000000\"}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/single wildcard requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/negated character-list requires exactly one character",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/super wildcard does not consume a literal of the pattern",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 7,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/empty pattern alternative",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 8,
+   "direction": "false-where-corpus-expects-true",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:8d24d5da77890080b54e920"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/a run of wildcards matches the empty string",
+   "result": [
+    "{\"x\":false}"
+   ],
+   "want": [
+    "{\"x\":true}"
+   ]
+  },
+  {
+   "case": 9,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "globmatch",
+   "file": "v1/globmatch/test-globmatch-wildcards.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "globmatch/wildcards do not cross any of multiple delimiters",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "jsonbuiltins",
+   "file": "v1/jsonbuiltins/test-is-valid.yaml",
+   "got": [
+    "RESULT",
+    "sha256:238e3266522d37633bf7487"
+   ],
+   "kind": "value-differs",
+   "note": "jsonbuiltins/yaml is_valid unreachable content",
+   "result": [
+    "{\"x\":[true,true,true]}"
+   ],
+   "want": [
+    "{\"x\":[false,false,true]}"
+   ]
+  },
+  {
+   "case": 0,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in major version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 1,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in minor version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in patch version",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 4,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/leading zero in trailing numeric pre-release identifier",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 5,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty pre-release section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 6,
+   "direction": "true-where-corpus-expects-false",
+   "expected": "RESULT",
+   "family": "semverisvalid",
+   "file": "v1/semverisvalid/test-semverisvalid-strict.yaml",
+   "got": [
+    "RESULT",
+    "sha256:dd39530208b606cf34b8c53"
+   ],
+   "kind": "value-differs",
+   "note": "semverisvalid/empty build metadata section",
+   "result": [
+    "{\"x\":true}"
+   ],
+   "want": [
+    "{\"x\":false}"
+   ]
+  },
+  {
+   "case": 2,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "sprintf",
+   "file": "v1/sprintf/test-sprintf.yaml",
+   "got": [
+    "RESULT",
+    "sha256:601bb373da9d9aa2b9c42ff"
+   ],
+   "kind": "value-differs",
+   "note": "sprintf/float/zero_fraction",
+   "result": [
+    "{\"x\":\"%!f(int64=0), %!f(int64=100), %!f(int64=000)\"}"
+   ],
+   "want": [
+    "{\"x\":\"0.000000, 100.0, 0.000\"}"
+   ]
+  },
+  {
+   "case": 3,
+   "direction": "non-boolean-value",
+   "expected": "RESULT",
+   "family": "sprintf",
+   "file": "v1/sprintf/test-sprintf.yaml",
+   "got": [
+    "RESULT",
+    "sha256:24a51e117ec570cfcfadf05"
+   ],
+   "kind": "value-differs",
+   "note": "sprintf/float/exponent",
+   "result": [
+    "{\"x\":\"%!f(string=1e2)\"}"
+   ],
+   "want": [
+    "{\"x\":\"100.000000\"}"
+   ]
+  }
+ ],
+ "engine": "opa-1.20.2",
+ "error_where_corpus_expects_result": 0,
+ "excluded": [
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v0/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v0/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/baseandvirtualdocs/test-baseandvirtualdocs-0704.yaml",
+   "note": "baseandvirtualdocs/base/virtual: conflicts",
+   "reason": "a base/virtual document conflict the opa binary's loader refuses at load and the library evaluates"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 0,
+   "file": "v1/time/test-time-0947.yaml",
+   "note": "time/time caching",
+   "reason": "uses test.sleep, a builtin the Go test harness registers and the opa binary does not have"
+  },
+  {
+   "agreed_anyway": false,
+   "case": 24,
+   "file": "v1/withkeyword/test-with-builtin-mock.yaml",
+   "note": "withkeyword/builtin-builtin: arity 0",
+   "reason": "mocks opa.runtime, which the harness answers with {} and the binary with its build information"
+  }
+ ],
+ "files": 2333,
+ "generated_utc": "2026-11-03T08:23:50Z",
+ "loud_by_family": {
+  "semvercompare": 6
+ },
+ "of_which_without_engine_error": 34,
+ "pin": "fa9da828ec764aed7ff0ddb0ea12316edde9a8c9",
+ "requests": 4347,
+ "result_where_corpus_expects_error": 6,
+ "seconds": 46,
+ "silent_boolean_direction": {
+  "false-where-corpus-expects-true": 4,
+  "non-boolean-value": 6,
+  "true-where-corpus-expects-false": 24
+ },
+ "silent_by_family": {
+  "globmatch": 14,
+  "jsonbuiltins": 2,
+  "semverisvalid": 14,
+  "sprintf": 4
+ }
+}
